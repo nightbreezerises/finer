@@ -19,11 +19,10 @@ _API_BASE = {
 """
 # 使用中转代理
 _API_BASE = {
-    "gpt-3.5-turbo": "https://api.openai-proxy.org/v1",        # 上下文窗口: 4k tokens
-    "gpt-3.5-turbo-0125": "https://api.openai-proxy.org/v1",    # 上下文窗口: 16k tokens
-    "gpt-4": "https://api.openai-proxy.org/v1",                 # 上下文窗口: 8k tokens
-    "gpt-4-turbo-preview": "https://api.openai-proxy.org/v1",   # 上下文窗口: 128k tokens
-    "gpt-4-0125-preview": "https://api.openai-proxy.org/v1",    # 上下文窗口: 128k tokens
+    "qwen-turbo":"https://dashscope.aliyuncs.com/compatible-mode/v1",
+    "qwen-flash":"https://dashscope.aliyuncs.com/compatible-mode/v1", 
+    "qwen-plus": "https://dashscope.aliyuncs.com/compatible-mode/v1",        
+    "qwen-max":"https://dashscope.aliyuncs.com/compatible-mode/v1"
 }
 
 SYSTEM_INSTRUCTION = "You are a helpful assistant."
@@ -45,7 +44,7 @@ def prepare_chatgpt_message(main_prompt):
 
 
 @retry(wait=wait_random_exponential(min=1, max=60), stop=stop_after_attempt(6))
-def call_gpts(client, chatgpt_messages, temperature=0.9, max_tokens=40, model="gpt-3.5-turbo"):
+def call_gpts(client, chatgpt_messages, temperature=0.9, max_tokens=40, model="qwen-turbo"):
     if max_tokens > 0:
         response = client.chat.completions.create(
             model=model,
@@ -79,7 +78,7 @@ def trim_question(question):
 class LLMBot:
     def __init__(
             self,
-            model="gpt-3.5-turbo",
+            model="qwen-flash",
             temperature=0.9,
             max_chat_token=-1,
     ):
@@ -123,7 +122,7 @@ class LLMBot:
 
 def test_get_llm_output():
     prompt = "hello world"
-    model = "gpt-3.5-turbo"
+    model = "qwen-flash"
     bot_llm = LLMBot(model=model)
     completion = bot_llm.infer(prompt)
     token = bot_llm.get_used_tokens()
