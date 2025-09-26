@@ -152,6 +152,10 @@ def main_eval(cfg, data_grouping, gt_category_sheet, encoder, classifier, cls_na
     total_pred_names = []
     total_label_names = []
     total_img_paths = []    # for visualization
+    
+    # For top-k accuracy calculation
+    total_similarities = []
+    
     for batch_idx, (images, labels, img_paths) in enumerate(tqdm(data_grouping)):
         images = images.to(cfg['device'])
         labels = labels.to(cfg['device'])
@@ -160,6 +164,9 @@ def main_eval(cfg, data_grouping, gt_category_sheet, encoder, classifier, cls_na
         image_encodings = F.normalize(image_encodings)
 
         similarity = image_encodings @ classifier.T
+        # Store similarities for top-k calculation
+        total_similarities.append(similarity.cpu().numpy())
+        
         # similarity = F.softmax(similarity/0.1, dim=1)
         prediction = similarity.argmax(dim=1)
         names_prediction = [cls_name_list[pred_idx] for pred_idx in prediction]
@@ -179,6 +186,44 @@ def main_eval(cfg, data_grouping, gt_category_sheet, encoder, classifier, cls_na
     results = {}
     results['acc_clustering'], results['nmi_clustering'], results['ari_clustering'] = \
         clustering_acc(total_preds, total_labels)
+
+    # Calculate top-1 and top-5 accuracy
+    total_similarities = np.concatenate(total_similarities, axis=0)
+    
+    # Create mapping from classifier class names to ground truth indices
+    gt_name_to_idx = {name: idx for idx, name in enumerate(gt_category_sheet)}
+    
+    # For each sample, find the top-k predicted class names and map them to ground truth indices
+    top1_correct = 0
+    top5_correct = 0
+    total_samples = len(total_labels)
+    
+    for i in range(total_samples):
+        # Get ground truth class name and index
+        gt_idx = int(total_labels[i])
+        gt_name = gt_category_sheet[gt_idx]
+        
+        # Get top-k predictions (indices in classifier)
+        similarities_for_sample = total_similarities[i]
+        top_k_classifier_indices = np.argsort(similarities_for_sample)[::-1]  # Sort in descending order
+        
+        # Map classifier indices to class names, then to ground truth indices
+        top_k_gt_indices = []
+        for classifier_idx in top_k_classifier_indices:
+            pred_name = cls_name_list[classifier_idx]
+            if pred_name in gt_name_to_idx:
+                top_k_gt_indices.append(gt_name_to_idx[pred_name])
+        
+        # Check top-1 accuracy
+        if len(top_k_gt_indices) > 0 and top_k_gt_indices[0] == gt_idx:
+            top1_correct += 1
+        
+        # Check top-5 accuracy
+        if gt_idx in top_k_gt_indices[:5]:
+            top5_correct += 1
+    
+    results['top1_accuracy'] = top1_correct / total_samples
+    results['top5_accuracy'] = top5_correct / total_samples
 
     del encoder
     # torch.cuda.empty_cache()
@@ -247,7 +292,6 @@ def dbscan_eval(cfg, data_grouping, encoder, cluster):
 
 def print_results(results: dict, method: str = 'clip'):
     method_name = method.upper()
-
     print("\n")
     print(colored("=" * 25 + f" {method_name}-based Final Results " + "=" * 25, "yellow"))
     print("\n")
@@ -255,6 +299,10 @@ def print_results(results: dict, method: str = 'clip'):
     print(f"Total {method_name}-based Clustering Acc: {100 * results['acc_clustering']}")
     print(f"Total {method_name}-based Clustering Nmi: {100 * results['nmi_clustering']}")
     print(f"Total {method_name}-based Clustering Ari: {100 * results['ari_clustering']}")
+    print("\n")
+    print(f"[Top-K Accuracy]")
+    print(f"Top-1 Accuracy: {100 * results['top1_accuracy']}")
+    print(f"Top-5 Accuracy: {100 * results['top5_accuracy']}")
     print("\n")
     print(f"[ssACC (semantic similarity ACC]")
     for try_model in ['sbert_base']:
@@ -332,6 +380,9 @@ if __name__ == "__main__":
 
     vilang_cACC = 0.0
     vilang_sACC = 0.0
+    vilang_top1_acc = 0.0
+    vilang_top5_acc = 0.0
+    
     for i in range(args.num_runs):
         # generate classifier
         #   |- upper bound
@@ -356,9 +407,13 @@ if __name__ == "__main__":
 
         vilang_cACC += vilang_results['acc_clustering']
         vilang_sACC += vilang_results['ssACC_sbert_base']
+        vilang_top1_acc += vilang_results['top1_accuracy']
+        vilang_top5_acc += vilang_results['top5_accuracy']
 
     vilang_cACC /= args.num_runs
     vilang_sACC /= args.num_runs
+    vilang_top1_acc /= args.num_runs
+    vilang_top5_acc /= args.num_runs
 
     print("\n")
     print(colored("=" * 25 + f" ViLang Final Results of {args.num_runs} runs, w/ {args.num_per_category} imgs per class"
@@ -367,4 +422,8 @@ if __name__ == "__main__":
     print(f"[Clustering]")
     print(f"Clustering ACC: {100*vilang_cACC}")
     print(f"Semantic ACC:   {100*vilang_sACC}")
+    print("\n")
+    print(f"[Top-K Accuracy]")
+    print(f"Top-1 Accuracy: {100*vilang_top1_acc}")
+    print(f"Top-5 Accuracy: {100*vilang_top5_acc}")
     print(colored("=" * 25 + "          END          " + "=" * 25, "yellow"))

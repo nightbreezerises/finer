@@ -199,7 +199,7 @@ class CarDiscovery196:
         self.targets = []
         for folder in self.class_folders:
             label = int(folder.split('/')[-1][:3])
-            # label = label - 1
+            label = label - 1  # Convert from 1-based to 0-based indexing
             file_names = os.listdir(folder)
 
             for name in file_names:

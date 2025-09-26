@@ -1,0 +1,1799 @@
+Namespace(config_file_env='./configs/env_machine.yml', config_file_expt='./configs/expts/pet37_all.yml', alpha=0.7, N_tta=10, num_per_category='3', num_runs=10)
+Number of GPUs: 1
+Device ID: 0 Device Name: NVIDIA RTX A6000
+['Siamese', 'Bulldog', 'Boxer', 'Samoyed', 'Cocker Spaniel', 'Dachshund', 'Basset Hound', 'Mastiff', 'British Shorthair', 'Scottish Fold', 'American Wirehair', 'Pit Bull Terrier', 'Boxer', 'Bulldog', 'Beagle', 'Hound', 'Terrier', 'Boxer', 'Bulldog', 'Pitbull', 'British Shorthair', 'Shih Tzu', 'Pekingese', 'Bichon Frise', 'American Cocker Spaniel', 'Exotic Shorthair', 'British Shorthair', 'Ragdoll', 'Ragdoll', 'Bengal', 'American Shorthair', 'Egyptian Mau', 'Poodle', 'Bichon Frise', 'West Highland White Terrier', 'Basset Hound', 'Dachshund', 'Beagle', 'Pointer', 'Dalmatian', 'Beagle', 'Miniature Pinscher', 'Doberman Pinscher', 'Manchester Terrier', 'Poodle', 'Bichon Frise', 'Maltese', 'Pug', 'Boston Terrier', 'French Bulldog', 'Chow Chow', 'Dalmatian', 'Basset Hound', 'English Pointer', 'Basset Hound', 'Bulldog', 'Boston Terrier', 'English Cocker Spaniel', 'Jack Russell Terrier', 'Dalmatian', 'English Setter', 'Bull Terrier', 'British Blue', 'Russian Blue', 'Korat', 'Siamese', 'American Shorthair', 'Maine Coon', 'Boxer', 'Persian Cat', 'Exotic Shorthair', 'British Shorthair', 'British Shorthair', 'American Shorthair', 'Exotic Shorthair', 'Shiba Inu', 'Shih Tzu', 'Bulldog', 'Boxer', 'Bullmastiff', 'Rottweiler', 'Maine Coon', 'Norwegian Forest Cat', 'Siberian Cat', 'Chihuahua', 'French Bulldog', 'Maine Coon', 'Siberian', 'Golden Retriever', 'Labrador Retriever', 'Bernese Mountain Dog', 'Chihuahua', 'Jack Russell Terrier', 'Pomeranian', 'Samoyed', 'Eskimo Dog', 'Spitz', 'Poodle', 'Dalmatian', 'Bulldog', 'Exotic Shorthair', 'Maine Coon', 'British Shorthair', 'Scottish Fold', 'Beagle', 'Dachshund', 'Boston Terrier', 'Hound mix', 'Siamese', 'Oriental Shorthair', 'Colorpoint Shorthair', 'Shiba Inu', 'Bombay', 'British Shorthair', 'Russian Blue', 'Scottish Fold', 'Bengal', 'American Shorthair', 'Bengal', 'Tabby', 'Domestic Shorthair', 'Beagle', 'Dachshund', 'Basset Hound', 'Pinscher', 'Miniature Pinscher', 'Doberman Pinscher', 'Pug', 'French Bulldog', 'Boston Terrier', 'Scottish Terrier', 'Cairn Terrier', 'West Highland White Terrier', 'Bichon Frise', 'Pomeranian', 'Shih Tzu', 'British Shorthair', 'American Shorthair', 'Russian Blue', 'Yorkshire Terrier', 'Yorkie', 'Silky Terrier', 'Scottish Terrier', 'West Highland White Terrier', 'Bichon Frise', 'Yorkshire Terrier', 'Yorkie', 'Small Terrier', 'Boston Terrier', 'French Bulldog', 'Boxer', 'Siamese', 'Maine Coon', 'Ragdoll', 'Samoyed', 'Bichon Frise', 'Jack Russell Terrier', 'Pug', 'French Bulldog', 'Bichon Frise', 'Boxer', 'Bulldog', 'Boston Terrier', 'Siamese', 'Bengal', 'Abyssinian', 'Small Pug', 'Pug', 'Bulldog', 'Boxer', 'St. Bernard', 'Bernese Mountain Dog', 'Greater Swiss Mountain Dog', 'Bengal', 'Boxer', 'Hound', 'Bulldog', 'Basset Hound', 'Bloodhound', 'Beagle', 'Bichon Frise', 'Sphynx', 'Devon Rex', 'Cornish Rex', 'Cocker Spaniel', 'Bulldog', 'Boxer', 'Dalmatian', 'Hound', 'Boxer', 'Dalmatian', 'Labrador Retriever', 'Sphynx', 'Devon Rex', 'Bambino', 'Egyptian Mau', 'Boxer', 'Boston Terrier', 'Bulldog', 'Chihuahua', 'Toy Fox Terrier', 'Pomeranian', 'Pomeranian', 'Scottish Terrier', 'Boston Terrier', 'Border Terrier', 'Persian', 'Maine Coon', 'Siberian', 'Chihuahua', 'Miniature Pinscher', 'Italian Greyhound', 'Siamese', 'Scottish Fold', 'British Shorthair', 'Pug', 'Bulldog', 'Boston Terrier', 'Shih Tzu', 'Persian Cat', 'Dachshund', 'Possible Cat Breeds', 'Scottish Fold', 'Russian Blue', 'Bulldog', 'Maine Coon', 'Turkish Angora', 'British Longhair', 'Bengal', 'Abyssinian', 'Egyptian Mau', 'American Shorthair', 'British Shorthair', 'Russian Blue', 'Dalmatian', 'Boxer', 'Pointer', 'St. Bernard', 'Mastiff', 'Boxer', 'Bulldog', 'Boxer', 'Boston Terrier', 'Cairn Terrier', 'St. Bernard', 'Newfoundland', 'Bernese Mountain Dog', 'Labrador Retriever', 'Boxer', 'Saint Bernard', 'Dalmatian', 'Boston Terrier', 'French Bulldog', 'Siamese', 'Exotic Shorthair', 'British Shorthair', 'British Shorthair', 'Russian Blue', 'American Shorthair', 'Tibetan Mastiff', 'Newfoundland', 'Leonberger', 'British Shorthair', 'Bengal', 'American Bobtail', 'Yorkshire Terrier', 'Shih Tzu', 'Maltese', 'Pug Dog', 'Sphynx', 'Devon Rex', 'Peterbald', 'Pointer', 'Dalmatian', 'Boston Terrier', 'Pug', 'Bulldog', 'Samoyed', 'Bichon Frise', 'Boston Terrier', 'Chihuahua', 'Toy Fox Terrier', 'Rat Terrier', 'Shiba Inu', 'Asian Samoyed', 'Labrador Retriever', 'Basset Hound', 'Dalmatian']
+0it [00:00, ?it/s]1it [00:00,  4.12it/s]3it [00:00,  9.77it/s]5it [00:00, 11.58it/s]7it [00:00, 12.27it/s]9it [00:00, 12.34it/s]11it [00:00, 13.41it/s]13it [00:01, 13.33it/s]15it [00:01, 13.90it/s]17it [00:01, 13.49it/s]19it [00:01, 14.50it/s]21it [00:01, 15.22it/s]23it [00:01, 15.23it/s]25it [00:01, 15.44it/s]27it [00:02, 14.76it/s]29it [00:02, 15.36it/s]31it [00:02, 14.43it/s]33it [00:02, 14.33it/s]35it [00:02, 13.72it/s]37it [00:02, 14.35it/s]39it [00:02, 13.72it/s]41it [00:03, 13.39it/s]43it [00:03, 14.02it/s]45it [00:03, 14.29it/s]47it [00:03, 14.83it/s]49it [00:03, 15.35it/s]51it [00:03, 15.75it/s]53it [00:03, 15.64it/s]55it [00:03, 16.09it/s]57it [00:04, 16.40it/s]59it [00:04, 16.39it/s]61it [00:04, 16.10it/s]63it [00:04, 15.56it/s]65it [00:04, 15.45it/s]67it [00:04, 15.78it/s]69it [00:04, 15.62it/s]71it [00:04, 15.13it/s]73it [00:05, 15.23it/s]75it [00:05, 15.79it/s]77it [00:05, 16.08it/s]79it [00:05, 16.09it/s]81it [00:05, 11.40it/s]83it [00:05, 12.35it/s]85it [00:05, 13.03it/s]87it [00:06, 13.69it/s]89it [00:06, 14.93it/s]91it [00:06, 14.64it/s]93it [00:06, 14.25it/s]95it [00:06, 12.53it/s]97it [00:06, 13.67it/s]99it [00:06, 14.57it/s]101it [00:07, 14.94it/s]103it [00:07, 14.98it/s]105it [00:07, 15.49it/s]107it [00:07, 15.60it/s]109it [00:07, 15.91it/s]111it [00:07, 16.10it/s]111it [00:07, 14.45it/s]
+Number of selected candidates = 50
+---> Each Classifier' shapes
+	 GT_classifier = 37
+	 ViLang_guessed = 50
+---> Evaluating
+  0%|          | 0/115 [00:00<?, ?it/s]  1%|          | 1/115 [00:01<02:13,  1.17s/it]  4%|▍         | 5/115 [00:01<00:22,  4.91it/s]  8%|▊         | 9/115 [00:01<00:11,  9.00it/s] 10%|█         | 12/115 [00:01<00:08, 12.14it/s] 13%|█▎        | 15/115 [00:01<00:06, 14.85it/s] 16%|█▌        | 18/115 [00:01<00:05, 17.40it/s] 19%|█▉        | 22/115 [00:01<00:04, 21.72it/s] 23%|██▎       | 26/115 [00:02<00:03, 25.23it/s] 26%|██▌       | 30/115 [00:02<00:03, 27.98it/s] 30%|██▉       | 34/115 [00:02<00:02, 30.09it/s] 33%|███▎      | 38/115 [00:02<00:02, 31.66it/s] 37%|███▋      | 42/115 [00:02<00:02, 32.81it/s] 40%|████      | 46/115 [00:02<00:02, 33.64it/s] 43%|████▎     | 50/115 [00:02<00:01, 34.22it/s] 47%|████▋     | 54/115 [00:02<00:01, 34.64it/s] 50%|█████     | 58/115 [00:02<00:01, 34.94it/s] 54%|█████▍    | 62/115 [00:03<00:01, 35.14it/s] 57%|█████▋    | 66/115 [00:03<00:01, 35.28it/s] 61%|██████    | 70/115 [00:03<00:01, 35.39it/s] 64%|██████▍   | 74/115 [00:03<00:01, 35.45it/s] 68%|██████▊   | 78/115 [00:03<00:01, 35.47it/s] 71%|███████▏  | 82/115 [00:03<00:00, 35.50it/s] 75%|███████▍  | 86/115 [00:03<00:00, 35.54it/s] 78%|███████▊  | 90/115 [00:03<00:00, 35.66it/s] 82%|████████▏ | 94/115 [00:03<00:00, 35.76it/s] 85%|████████▌ | 98/115 [00:04<00:00, 35.82it/s] 89%|████████▊ | 102/115 [00:04<00:00, 35.87it/s] 92%|█████████▏| 106/115 [00:04<00:00, 35.91it/s] 96%|█████████▌| 110/115 [00:04<00:00, 35.92it/s] 99%|█████████▉| 114/115 [00:04<00:00, 35.95it/s]100%|██████████| 115/115 [00:04<00:00, 25.21it/s]
+Loading all-mpnet-base-v2...
+Encoding...
+pred_feats.shape torch.Size([3669, 768])
+gt_feats.shape torch.Size([3669, 768])
+Semantic similarity score = 0.8777691125869751
+---> Evaluating
+  0%|          | 0/115 [00:00<?, ?it/s]huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+  1%|          | 1/115 [00:00<01:32,  1.23it/s]  3%|▎         | 4/115 [00:00<00:21,  5.28it/s]  7%|▋         | 8/115 [00:01<00:09, 10.92it/s] 10%|█         | 12/115 [00:01<00:06, 16.11it/s] 14%|█▍        | 16/115 [00:01<00:04, 20.60it/s] 17%|█▋        | 20/115 [00:01<00:03, 24.33it/s] 21%|██        | 24/115 [00:01<00:03, 27.28it/s] 24%|██▍       | 28/115 [00:01<00:02, 29.53it/s] 28%|██▊       | 32/115 [00:01<00:02, 31.25it/s] 31%|███▏      | 36/115 [00:01<00:02, 32.47it/s] 35%|███▍      | 40/115 [00:01<00:02, 33.39it/s] 38%|███▊      | 44/115 [00:02<00:02, 33.89it/s] 42%|████▏     | 48/115 [00:02<00:01, 34.37it/s] 45%|████▌     | 52/115 [00:02<00:01, 34.69it/s] 49%|████▊     | 56/115 [00:02<00:01, 34.97it/s] 52%|█████▏    | 60/115 [00:02<00:01, 35.07it/s] 56%|█████▌    | 64/115 [00:02<00:01, 35.23it/s] 59%|█████▉    | 68/115 [00:02<00:01, 35.33it/s] 63%|██████▎   | 72/115 [00:02<00:01, 35.42it/s] 66%|██████▌   | 76/115 [00:02<00:01, 35.36it/s] 70%|██████▉   | 80/115 [00:03<00:00, 35.21it/s] 73%|███████▎  | 84/115 [00:03<00:00, 35.31it/s] 77%|███████▋  | 88/115 [00:03<00:00, 35.46it/s] 80%|████████  | 92/115 [00:03<00:00, 35.61it/s] 83%|████████▎ | 96/115 [00:03<00:00, 35.71it/s] 87%|████████▋ | 100/115 [00:03<00:00, 35.77it/s] 90%|█████████ | 104/115 [00:03<00:00, 35.82it/s] 94%|█████████▍| 108/115 [00:03<00:00, 35.86it/s] 97%|█████████▋| 112/115 [00:03<00:00, 35.89it/s]100%|██████████| 115/115 [00:04<00:00, 27.78it/s]
+Loading all-mpnet-base-v2...
+Encoding...
+pred_feats.shape torch.Size([3669, 768])
+gt_feats.shape torch.Size([3669, 768])
+Semantic similarity score = 0.7356635332107544
+
+
+========================= UPPERBOUND: CLIP ZERO-SHOT-based Final Results =========================
+
+
+[Classification Accuracy]
+Total UPPERBOUND: CLIP ZERO-SHOT-based Top-1 Acc: 81.63%
+Total UPPERBOUND: CLIP ZERO-SHOT-based Top-5 Acc: 96.16%
+
+
+[Clustering Accuracy]
+Total UPPERBOUND: CLIP ZERO-SHOT-based cACC: 81.63%
+Total UPPERBOUND: CLIP ZERO-SHOT-based NMI: 86.63%
+Total UPPERBOUND: CLIP ZERO-SHOT-based ARI: 71.88%
+
+
+[ssACC (semantic similarity ACC)]
+ssACC_sbert_base: 87.78%
+=========================          END          =========================
+
+
+========================= OURS: VILANGGUESSED W/ ALPHA=0.7, N_TTA=10-based Final Results =========================
+
+
+[Classification Accuracy]
+Total OURS: VILANGGUESSED W/ ALPHA=0.7, N_TTA=10-based Top-1 Acc: 1.80%
+Total OURS: VILANGGUESSED W/ ALPHA=0.7, N_TTA=10-based Top-5 Acc: 13.22%
+
+
+[Clustering Accuracy]
+Total OURS: VILANGGUESSED W/ ALPHA=0.7, N_TTA=10-based cACC: 72.77%
+Total OURS: VILANGGUESSED W/ ALPHA=0.7, N_TTA=10-based NMI: 81.48%
+Total OURS: VILANGGUESSED W/ ALPHA=0.7, N_TTA=10-based ARI: 64.22%
+
+
+[ssACC (semantic similarity ACC)]
+ssACC_sbert_base: 73.57%
+=========================          END          =========================
+0it [00:00, ?it/s]2it [00:00, 16.22it/s]4it [00:00, 16.18it/s]6it [00:00, 15.24it/s]8it [00:00, 15.15it/s]10it [00:00, 16.56it/s]12it [00:00, 14.96it/s]14it [00:00, 15.39it/s]16it [00:01, 15.88it/s]18it [00:01, 15.01it/s]21it [00:01, 16.72it/s]23it [00:01, 16.59it/s]25it [00:01, 15.38it/s]27it [00:01, 14.29it/s]29it [00:01, 15.34it/s]31it [00:01, 16.35it/s]33it [00:02, 16.03it/s]35it [00:02, 15.71it/s]37it [00:02, 11.23it/s]39it [00:02, 12.11it/s]41it [00:02, 12.43it/s]43it [00:03, 11.86it/s]45it [00:03,  9.32it/s]47it [00:03,  9.06it/s]49it [00:03,  8.60it/s]50it [00:03,  8.40it/s]51it [00:04,  7.76it/s]52it [00:04,  7.40it/s]53it [00:04,  7.72it/s]54it [00:04,  7.99it/s]55it [00:04,  8.29it/s]56it [00:04,  7.93it/s]57it [00:04,  6.50it/s]58it [00:05,  6.65it/s]59it [00:05,  6.97it/s]60it [00:05,  6.29it/s]61it [00:05,  6.22it/s]62it [00:05,  6.38it/s]63it [00:05,  6.91it/s]64it [00:06,  6.73it/s]65it [00:06,  7.43it/s]66it [00:06,  7.82it/s]67it [00:06,  7.67it/s]68it [00:06,  6.00it/s]69it [00:06,  6.21it/s]70it [00:07,  5.43it/s]71it [00:07,  3.84it/s]72it [00:07,  4.19it/s]73it [00:07,  4.88it/s]74it [00:07,  5.50it/s]75it [00:07,  6.35it/s]76it [00:08,  6.45it/s]77it [00:08,  6.57it/s]78it [00:08,  6.78it/s]79it [00:08,  7.26it/s]80it [00:08,  4.35it/s]81it [00:09,  4.99it/s]82it [00:09,  5.14it/s]83it [00:09,  4.70it/s]84it [00:09,  5.27it/s]85it [00:09,  6.03it/s]86it [00:09,  5.70it/s]87it [00:10,  5.96it/s]88it [00:10,  6.44it/s]89it [00:10,  6.54it/s]90it [00:10,  6.50it/s]91it [00:10,  5.62it/s]92it [00:11,  5.52it/s]93it [00:11,  6.02it/s]94it [00:11,  5.48it/s]95it [00:11,  5.81it/s]96it [00:11,  5.80it/s]98it [00:11,  6.95it/s]99it [00:12,  7.05it/s]100it [00:12,  7.16it/s]101it [00:12,  7.02it/s]103it [00:12,  8.01it/s]104it [00:12,  7.60it/s]105it [00:12,  6.73it/s]106it [00:12,  7.10it/s]107it [00:13,  7.03it/s]108it [00:13,  7.52it/s]109it [00:13,  7.10it/s]111it [00:13,  8.04it/s]111it [00:13,  8.15it/s]
+Number of selected candidates = 50
+---> Each Classifier' shapes
+	 GT_classifier = 37
+	 ViLang_guessed = 50
+---> Evaluating
+  0%|          | 0/115 [00:00<?, ?it/s]huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+  1%|          | 1/115 [00:01<02:32,  1.34s/it]  4%|▍         | 5/115 [00:01<00:24,  4.48it/s]  8%|▊         | 9/115 [00:01<00:12,  8.59it/s] 11%|█▏        | 13/115 [00:01<00:07, 12.87it/s] 15%|█▍        | 17/115 [00:01<00:05, 17.07it/s] 18%|█▊        | 21/115 [00:01<00:04, 20.94it/s] 22%|██▏       | 25/115 [00:02<00:03, 24.30it/s] 25%|██▌       | 29/115 [00:02<00:03, 27.08it/s] 29%|██▊       | 33/115 [00:02<00:02, 29.31it/s] 32%|███▏      | 37/115 [00:02<00:02, 31.01it/s] 36%|███▌      | 41/115 [00:02<00:02, 32.29it/s] 39%|███▉      | 45/115 [00:02<00:02, 33.22it/s] 43%|████▎     | 49/115 [00:02<00:01, 33.89it/s] 46%|████▌     | 53/115 [00:02<00:01, 34.37it/s] 50%|████▉     | 57/115 [00:02<00:01, 34.70it/s] 53%|█████▎    | 61/115 [00:03<00:01, 34.91it/s] 57%|█████▋    | 65/115 [00:03<00:01, 35.01it/s] 60%|██████    | 69/115 [00:03<00:01, 35.16it/s] 63%|██████▎   | 73/115 [00:03<00:01, 35.12it/s] 67%|██████▋   | 77/115 [00:03<00:01, 35.24it/s] 70%|███████   | 81/115 [00:03<00:00, 35.20it/s] 74%|███████▍  | 85/115 [00:03<00:00, 35.29it/s] 77%|███████▋  | 89/115 [00:03<00:00, 35.39it/s] 81%|████████  | 93/115 [00:03<00:00, 35.48it/s] 84%|████████▍ | 97/115 [00:04<00:00, 35.57it/s] 88%|████████▊ | 101/115 [00:04<00:00, 35.62it/s] 91%|█████████▏| 105/115 [00:04<00:00, 35.64it/s] 95%|█████████▍| 109/115 [00:04<00:00, 35.67it/s] 98%|█████████▊| 113/115 [00:04<00:00, 35.68it/s]100%|██████████| 115/115 [00:04<00:00, 24.79it/s]
+Loading all-mpnet-base-v2...
+Encoding...
+pred_feats.shape torch.Size([3669, 768])
+gt_feats.shape torch.Size([3669, 768])
+Semantic similarity score = 0.8777691721916199
+---> Evaluating
+  0%|          | 0/115 [00:00<?, ?it/s]huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+  1%|          | 1/115 [00:01<02:27,  1.29s/it]  4%|▍         | 5/115 [00:01<00:23,  4.61it/s]  8%|▊         | 9/115 [00:01<00:12,  8.82it/s] 11%|█▏        | 13/115 [00:01<00:07, 13.17it/s] 15%|█▍        | 17/115 [00:01<00:05, 17.38it/s] 18%|█▊        | 21/115 [00:01<00:04, 21.18it/s] 22%|██▏       | 25/115 [00:01<00:03, 24.44it/s] 25%|██▌       | 29/115 [00:02<00:03, 27.13it/s] 29%|██▊       | 33/115 [00:02<00:02, 29.29it/s] 32%|███▏      | 37/115 [00:02<00:02, 30.97it/s] 36%|███▌      | 41/115 [00:02<00:02, 32.19it/s] 39%|███▉      | 45/115 [00:02<00:02, 33.15it/s] 43%|████▎     | 49/115 [00:02<00:01, 33.86it/s] 46%|████▌     | 53/115 [00:02<00:01, 34.39it/s] 50%|████▉     | 57/115 [00:02<00:01, 34.75it/s] 53%|█████▎    | 61/115 [00:02<00:01, 35.01it/s] 57%|█████▋    | 65/115 [00:03<00:01, 35.03it/s] 60%|██████    | 69/115 [00:03<00:01, 35.08it/s] 63%|██████▎   | 73/115 [00:03<00:01, 35.04it/s] 67%|██████▋   | 77/115 [00:03<00:01, 34.97it/s] 70%|███████   | 81/115 [00:03<00:00, 35.02it/s] 74%|███████▍  | 85/115 [00:03<00:00, 35.12it/s] 77%|███████▋  | 89/115 [00:03<00:00, 35.24it/s] 81%|████████  | 93/115 [00:03<00:00, 35.37it/s] 84%|████████▍ | 97/115 [00:04<00:00, 35.44it/s] 88%|████████▊ | 101/115 [00:04<00:00, 35.49it/s] 91%|█████████▏| 105/115 [00:04<00:00, 35.53it/s] 95%|█████████▍| 109/115 [00:04<00:00, 35.56it/s] 98%|█████████▊| 113/115 [00:04<00:00, 35.60it/s]100%|██████████| 115/115 [00:04<00:00, 24.96it/s]
+Loading all-mpnet-base-v2...
+Encoding...
+pred_feats.shape torch.Size([3669, 768])
+gt_feats.shape torch.Size([3669, 768])
+Semantic similarity score = 0.7416358590126038
+
+
+========================= UPPERBOUND: CLIP ZERO-SHOT-based Final Results =========================
+
+
+[Classification Accuracy]
+Total UPPERBOUND: CLIP ZERO-SHOT-based Top-1 Acc: 81.63%
+Total UPPERBOUND: CLIP ZERO-SHOT-based Top-5 Acc: 96.16%
+
+
+[Clustering Accuracy]
+Total UPPERBOUND: CLIP ZERO-SHOT-based cACC: 81.63%
+Total UPPERBOUND: CLIP ZERO-SHOT-based NMI: 86.63%
+Total UPPERBOUND: CLIP ZERO-SHOT-based ARI: 71.88%
+
+
+[ssACC (semantic similarity ACC)]
+ssACC_sbert_base: 87.78%
+=========================          END          =========================
+
+
+========================= OURS: VILANGGUESSED W/ ALPHA=0.7, N_TTA=10-based Final Results =========================
+
+
+[Classification Accuracy]
+Total OURS: VILANGGUESSED W/ ALPHA=0.7, N_TTA=10-based Top-1 Acc: 1.83%
+Total OURS: VILANGGUESSED W/ ALPHA=0.7, N_TTA=10-based Top-5 Acc: 13.25%
+
+
+[Clustering Accuracy]
+Total OURS: VILANGGUESSED W/ ALPHA=0.7, N_TTA=10-based cACC: 72.96%
+Total OURS: VILANGGUESSED W/ ALPHA=0.7, N_TTA=10-based NMI: 82.06%
+Total OURS: VILANGGUESSED W/ ALPHA=0.7, N_TTA=10-based ARI: 65.06%
+
+
+[ssACC (semantic similarity ACC)]
+ssACC_sbert_base: 74.16%
+=========================          END          =========================
+0it [00:00, ?it/s]2it [00:00, 15.51it/s]4it [00:00, 15.08it/s]6it [00:00, 14.47it/s]8it [00:00, 15.13it/s]11it [00:00, 16.91it/s]13it [00:00, 16.13it/s]15it [00:00, 16.58it/s]17it [00:01, 12.74it/s]19it [00:01, 13.98it/s]22it [00:01, 15.84it/s]24it [00:01, 13.21it/s]26it [00:02,  9.44it/s]28it [00:02,  8.50it/s]30it [00:02,  7.02it/s]31it [00:02,  6.63it/s]32it [00:03,  6.64it/s]33it [00:03,  6.84it/s]34it [00:03,  6.59it/s]35it [00:03,  6.60it/s]36it [00:03,  6.62it/s]37it [00:03,  6.48it/s]38it [00:03,  6.46it/s]39it [00:04,  6.27it/s]40it [00:04,  6.16it/s]41it [00:04,  5.76it/s]42it [00:04,  5.84it/s]43it [00:04,  6.30it/s]44it [00:04,  6.61it/s]45it [00:05,  7.25it/s]46it [00:05,  6.59it/s]47it [00:05,  6.93it/s]48it [00:05,  6.03it/s]49it [00:05,  5.39it/s]50it [00:05,  5.53it/s]51it [00:06,  6.34it/s]52it [00:06,  6.73it/s]53it [00:06,  6.51it/s]55it [00:06,  6.71it/s]56it [00:06,  6.53it/s]57it [00:06,  6.86it/s]58it [00:07,  6.62it/s]59it [00:07,  6.62it/s]60it [00:07,  6.88it/s]61it [00:07,  7.22it/s]62it [00:07,  7.33it/s]63it [00:07,  7.26it/s]64it [00:07,  6.75it/s]65it [00:08,  6.79it/s]66it [00:08,  6.59it/s]67it [00:08,  6.33it/s]68it [00:08,  6.43it/s]69it [00:08,  6.71it/s]70it [00:08,  6.36it/s]71it [00:09,  6.55it/s]72it [00:09,  7.00it/s]74it [00:09,  8.30it/s]75it [00:09,  7.10it/s]77it [00:09,  8.57it/s]79it [00:10,  8.02it/s]80it [00:10,  5.72it/s]81it [00:10,  6.05it/s]82it [00:10,  6.26it/s]83it [00:10,  6.42it/s]84it [00:10,  6.18it/s]85it [00:11,  6.46it/s]86it [00:11,  6.69it/s]87it [00:11,  6.80it/s]88it [00:11,  6.96it/s]89it [00:11,  6.97it/s]90it [00:11,  6.88it/s]91it [00:11,  7.39it/s]92it [00:12,  7.39it/s]93it [00:12,  7.35it/s]94it [00:12,  5.61it/s]95it [00:12,  6.11it/s]96it [00:12,  6.00it/s]97it [00:12,  6.00it/s]98it [00:13,  5.76it/s]100it [00:13,  7.40it/s]101it [00:13,  7.78it/s]102it [00:13,  8.07it/s]103it [00:13,  7.60it/s]104it [00:13,  7.97it/s]105it [00:13,  7.55it/s]106it [00:14,  7.82it/s]107it [00:14,  7.69it/s]108it [00:14,  7.87it/s]109it [00:14,  7.00it/s]110it [00:14,  7.58it/s]111it [00:14,  7.24it/s]111it [00:14,  7.52it/s]
+Number of selected candidates = 50
+---> Each Classifier' shapes
+	 GT_classifier = 37
+	 ViLang_guessed = 50
+---> Evaluating
+  0%|          | 0/115 [00:00<?, ?it/s]huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+  1%|          | 1/115 [00:01<02:05,  1.10s/it]  3%|▎         | 4/115 [00:01<00:26,  4.19it/s]  7%|▋         | 8/115 [00:01<00:11,  9.01it/s] 10%|█         | 12/115 [00:01<00:07, 13.79it/s] 14%|█▍        | 16/115 [00:01<00:05, 18.24it/s] 17%|█▋        | 20/115 [00:01<00:04, 22.14it/s] 21%|██        | 24/115 [00:01<00:03, 25.41it/s] 24%|██▍       | 28/115 [00:01<00:03, 28.02it/s] 28%|██▊       | 32/115 [00:02<00:02, 30.03it/s] 31%|███▏      | 36/115 [00:02<00:02, 31.52it/s] 35%|███▍      | 40/115 [00:02<00:02, 32.61it/s] 38%|███▊      | 44/115 [00:02<00:02, 33.43it/s] 42%|████▏     | 48/115 [00:02<00:01, 33.91it/s] 45%|████▌     | 52/115 [00:02<00:01, 34.32it/s] 49%|████▊     | 56/115 [00:02<00:01, 34.61it/s] 52%|█████▏    | 60/115 [00:02<00:01, 34.83it/s] 56%|█████▌    | 64/115 [00:02<00:01, 34.97it/s] 59%|█████▉    | 68/115 [00:03<00:01, 35.03it/s] 63%|██████▎   | 72/115 [00:03<00:01, 34.99it/s] 66%|██████▌   | 76/115 [00:03<00:01, 35.05it/s] 70%|██████▉   | 80/115 [00:03<00:01, 34.97it/s] 73%|███████▎  | 84/115 [00:03<00:00, 34.96it/s] 77%|███████▋  | 88/115 [00:03<00:00, 35.12it/s] 80%|████████  | 92/115 [00:03<00:00, 35.27it/s] 83%|████████▎ | 96/115 [00:03<00:00, 35.38it/s] 87%|████████▋ | 100/115 [00:03<00:00, 35.46it/s] 90%|█████████ | 104/115 [00:04<00:00, 35.53it/s] 94%|█████████▍| 108/115 [00:04<00:00, 35.54it/s] 97%|█████████▋| 112/115 [00:04<00:00, 35.58it/s]100%|██████████| 115/115 [00:04<00:00, 25.85it/s]
+Loading all-mpnet-base-v2...
+Encoding...
+pred_feats.shape torch.Size([3669, 768])
+gt_feats.shape torch.Size([3669, 768])
+Semantic similarity score = 0.8777691721916199
+---> Evaluating
+  0%|          | 0/115 [00:00<?, ?it/s]huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+  1%|          | 1/115 [00:01<02:13,  1.17s/it]  4%|▍         | 5/115 [00:01<00:21,  5.05it/s]  8%|▊         | 9/115 [00:01<00:11,  9.53it/s] 11%|█▏        | 13/115 [00:01<00:07, 14.03it/s] 15%|█▍        | 17/115 [00:01<00:05, 18.24it/s] 18%|█▊        | 21/115 [00:01<00:04, 22.01it/s] 22%|██▏       | 25/115 [00:01<00:03, 25.24it/s] 25%|██▌       | 29/115 [00:01<00:03, 27.84it/s] 29%|██▊       | 33/115 [00:02<00:02, 29.87it/s] 32%|███▏      | 37/115 [00:02<00:02, 31.39it/s] 36%|███▌      | 41/115 [00:02<00:02, 32.54it/s] 39%|███▉      | 45/115 [00:02<00:02, 33.29it/s] 43%|████▎     | 49/115 [00:02<00:01, 33.80it/s] 46%|████▌     | 53/115 [00:02<00:01, 34.13it/s] 50%|████▉     | 57/115 [00:02<00:01, 34.48it/s] 53%|█████▎    | 61/115 [00:02<00:01, 34.75it/s] 57%|█████▋    | 65/115 [00:02<00:01, 34.93it/s] 60%|██████    | 69/115 [00:03<00:01, 35.05it/s] 63%|██████▎   | 73/115 [00:03<00:01, 35.07it/s] 67%|██████▋   | 77/115 [00:03<00:01, 35.16it/s] 70%|███████   | 81/115 [00:03<00:00, 35.22it/s] 74%|███████▍  | 85/115 [00:03<00:00, 35.30it/s] 77%|███████▋  | 89/115 [00:03<00:00, 35.28it/s] 81%|████████  | 93/115 [00:03<00:00, 35.27it/s] 84%|████████▍ | 97/115 [00:03<00:00, 35.25it/s] 88%|████████▊ | 101/115 [00:04<00:00, 35.36it/s] 91%|█████████▏| 105/115 [00:04<00:00, 35.46it/s] 95%|█████████▍| 109/115 [00:04<00:00, 35.54it/s] 98%|█████████▊| 113/115 [00:04<00:00, 35.59it/s]100%|██████████| 115/115 [00:04<00:00, 25.67it/s]
+Loading all-mpnet-base-v2...
+Encoding...
+pred_feats.shape torch.Size([3669, 768])
+gt_feats.shape torch.Size([3669, 768])
+Semantic similarity score = 0.7423934936523438
+
+
+========================= UPPERBOUND: CLIP ZERO-SHOT-based Final Results =========================
+
+
+[Classification Accuracy]
+Total UPPERBOUND: CLIP ZERO-SHOT-based Top-1 Acc: 81.63%
+Total UPPERBOUND: CLIP ZERO-SHOT-based Top-5 Acc: 96.16%
+
+
+[Clustering Accuracy]
+Total UPPERBOUND: CLIP ZERO-SHOT-based cACC: 81.63%
+Total UPPERBOUND: CLIP ZERO-SHOT-based NMI: 86.63%
+Total UPPERBOUND: CLIP ZERO-SHOT-based ARI: 71.88%
+
+
+[ssACC (semantic similarity ACC)]
+ssACC_sbert_base: 87.78%
+=========================          END          =========================
+
+
+========================= OURS: VILANGGUESSED W/ ALPHA=0.7, N_TTA=10-based Final Results =========================
+
+
+[Classification Accuracy]
+Total OURS: VILANGGUESSED W/ ALPHA=0.7, N_TTA=10-based Top-1 Acc: 1.69%
+Total OURS: VILANGGUESSED W/ ALPHA=0.7, N_TTA=10-based Top-5 Acc: 13.16%
+
+
+[Clustering Accuracy]
+Total OURS: VILANGGUESSED W/ ALPHA=0.7, N_TTA=10-based cACC: 73.43%
+Total OURS: VILANGGUESSED W/ ALPHA=0.7, N_TTA=10-based NMI: 81.87%
+Total OURS: VILANGGUESSED W/ ALPHA=0.7, N_TTA=10-based ARI: 64.82%
+
+
+[ssACC (semantic similarity ACC)]
+ssACC_sbert_base: 74.24%
+=========================          END          =========================
+0it [00:00, ?it/s]2it [00:00, 14.19it/s]4it [00:00, 15.40it/s]6it [00:00, 15.26it/s]8it [00:00, 15.25it/s]11it [00:00, 16.55it/s]13it [00:00, 15.86it/s]15it [00:00, 14.71it/s]17it [00:01, 14.57it/s]19it [00:01, 12.36it/s]21it [00:01, 13.53it/s]23it [00:01, 14.06it/s]25it [00:01, 10.21it/s]27it [00:02,  9.38it/s]29it [00:02,  9.21it/s]31it [00:02,  9.38it/s]33it [00:02,  8.42it/s]34it [00:03,  6.11it/s]35it [00:03,  6.10it/s]36it [00:03,  5.78it/s]37it [00:03,  5.84it/s]38it [00:03,  6.27it/s]39it [00:04,  6.86it/s]40it [00:04,  6.48it/s]41it [00:04,  6.41it/s]42it [00:04,  6.31it/s]43it [00:04,  6.08it/s]44it [00:04,  6.43it/s]45it [00:04,  6.68it/s]46it [00:05,  7.14it/s]47it [00:05,  7.74it/s]48it [00:05,  7.92it/s]49it [00:05,  7.30it/s]51it [00:05,  7.58it/s]52it [00:06,  6.06it/s]53it [00:06,  5.99it/s]54it [00:06,  6.45it/s]55it [00:06,  6.48it/s]56it [00:06,  6.51it/s]58it [00:06,  8.06it/s]59it [00:06,  7.11it/s]60it [00:07,  6.74it/s]61it [00:07,  6.35it/s]62it [00:07,  6.50it/s]63it [00:07,  6.76it/s]64it [00:07,  6.76it/s]65it [00:07,  6.62it/s]66it [00:08,  6.66it/s]67it [00:08,  6.28it/s]68it [00:08,  6.18it/s]69it [00:08,  6.34it/s]70it [00:08,  7.09it/s]71it [00:08,  6.73it/s]72it [00:08,  7.01it/s]74it [00:09,  8.32it/s]75it [00:09,  7.62it/s]76it [00:09,  7.94it/s]77it [00:09,  8.28it/s]78it [00:09,  7.90it/s]79it [00:09,  7.54it/s]80it [00:10,  4.19it/s]81it [00:10,  4.86it/s]82it [00:10,  4.60it/s]83it [00:10,  5.08it/s]84it [00:11,  4.80it/s]85it [00:11,  4.88it/s]86it [00:11,  4.06it/s]87it [00:11,  4.23it/s]88it [00:12,  4.48it/s]89it [00:12,  4.01it/s]90it [00:12,  3.98it/s]91it [00:12,  4.16it/s]92it [00:13,  3.96it/s]93it [00:13,  4.29it/s]94it [00:13,  3.97it/s]95it [00:13,  4.84it/s]96it [00:13,  5.45it/s]98it [00:13,  7.07it/s]100it [00:14,  8.09it/s]101it [00:14,  8.08it/s]102it [00:14,  7.06it/s]104it [00:14,  7.38it/s]105it [00:14,  7.68it/s]106it [00:14,  7.84it/s]107it [00:15,  8.21it/s]108it [00:15,  8.29it/s]109it [00:15,  8.49it/s]110it [00:15,  8.30it/s]111it [00:15,  7.78it/s]111it [00:15,  7.13it/s]
+Number of selected candidates = 50
+---> Each Classifier' shapes
+	 GT_classifier = 37
+	 ViLang_guessed = 50
+---> Evaluating
+  0%|          | 0/115 [00:00<?, ?it/s]huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+  1%|          | 1/115 [00:01<02:17,  1.21s/it]  4%|▍         | 5/115 [00:01<00:22,  4.90it/s]  8%|▊         | 9/115 [00:01<00:11,  9.27it/s] 11%|█▏        | 13/115 [00:01<00:07, 13.70it/s] 15%|█▍        | 17/115 [00:01<00:05, 17.88it/s] 18%|█▊        | 21/115 [00:01<00:04, 21.70it/s] 22%|██▏       | 25/115 [00:01<00:03, 24.85it/s] 25%|██▌       | 29/115 [00:02<00:03, 27.49it/s] 29%|██▊       | 33/115 [00:02<00:02, 29.58it/s] 32%|███▏      | 37/115 [00:02<00:02, 31.03it/s] 36%|███▌      | 41/115 [00:02<00:02, 32.25it/s] 39%|███▉      | 45/115 [00:02<00:02, 33.07it/s] 43%|████▎     | 49/115 [00:02<00:01, 33.69it/s] 46%|████▌     | 53/115 [00:02<00:01, 34.16it/s] 50%|████▉     | 57/115 [00:02<00:01, 34.37it/s] 53%|█████▎    | 61/115 [00:02<00:01, 34.70it/s] 57%|█████▋    | 65/115 [00:03<00:01, 34.91it/s] 60%|██████    | 69/115 [00:03<00:01, 35.05it/s] 63%|██████▎   | 73/115 [00:03<00:01, 35.15it/s] 67%|██████▋   | 77/115 [00:03<00:01, 35.24it/s] 70%|███████   | 81/115 [00:03<00:00, 35.29it/s] 74%|███████▍  | 85/115 [00:03<00:00, 35.34it/s] 77%|███████▋  | 89/115 [00:03<00:00, 35.42it/s] 81%|████████  | 93/115 [00:03<00:00, 35.49it/s] 84%|████████▍ | 97/115 [00:03<00:00, 35.53it/s] 88%|████████▊ | 101/115 [00:04<00:00, 35.54it/s] 91%|█████████▏| 105/115 [00:04<00:00, 35.57it/s] 95%|█████████▍| 109/115 [00:04<00:00, 35.50it/s] 98%|█████████▊| 113/115 [00:04<00:00, 35.51it/s]100%|██████████| 115/115 [00:04<00:00, 25.36it/s]
+Loading all-mpnet-base-v2...
+Encoding...
+pred_feats.shape torch.Size([3669, 768])
+gt_feats.shape torch.Size([3669, 768])
+Semantic similarity score = 0.8777691125869751
+---> Evaluating
+  0%|          | 0/115 [00:00<?, ?it/s]huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+  1%|          | 1/115 [00:01<02:19,  1.23s/it]  3%|▎         | 3/115 [00:01<00:40,  2.80it/s]  6%|▌         | 7/115 [00:01<00:14,  7.45it/s] 10%|▉         | 11/115 [00:01<00:08, 12.19it/s] 13%|█▎        | 15/115 [00:01<00:05, 16.72it/s] 17%|█▋        | 19/115 [00:01<00:04, 20.80it/s] 20%|██        | 23/115 [00:01<00:03, 24.26it/s] 23%|██▎       | 27/115 [00:02<00:03, 27.10it/s] 27%|██▋       | 31/115 [00:02<00:02, 29.35it/s] 30%|███       | 35/115 [00:02<00:02, 31.07it/s] 34%|███▍      | 39/115 [00:02<00:02, 32.30it/s] 37%|███▋      | 43/115 [00:02<00:02, 33.09it/s] 41%|████      | 47/115 [00:02<00:02, 33.73it/s] 44%|████▍     | 51/115 [00:02<00:01, 34.14it/s] 48%|████▊     | 55/115 [00:02<00:01, 34.40it/s] 51%|█████▏    | 59/115 [00:02<00:01, 34.65it/s] 55%|█████▍    | 63/115 [00:03<00:01, 34.83it/s] 58%|█████▊    | 67/115 [00:03<00:01, 35.08it/s] 62%|██████▏   | 71/115 [00:03<00:01, 35.22it/s] 65%|██████▌   | 75/115 [00:03<00:01, 35.32it/s] 69%|██████▊   | 79/115 [00:03<00:01, 35.35it/s] 72%|███████▏  | 83/115 [00:03<00:00, 35.37it/s] 76%|███████▌  | 87/115 [00:03<00:00, 35.30it/s] 79%|███████▉  | 91/115 [00:03<00:00, 35.43it/s] 83%|████████▎ | 95/115 [00:03<00:00, 35.51it/s] 86%|████████▌ | 99/115 [00:04<00:00, 35.59it/s] 90%|████████▉ | 103/115 [00:04<00:00, 35.69it/s] 93%|█████████▎| 107/115 [00:04<00:00, 35.74it/s] 97%|█████████▋| 111/115 [00:04<00:00, 35.82it/s]100%|██████████| 115/115 [00:04<00:00, 36.69it/s]100%|██████████| 115/115 [00:04<00:00, 25.01it/s]
+Loading all-mpnet-base-v2...
+Encoding...
+pred_feats.shape torch.Size([3669, 768])
+gt_feats.shape torch.Size([3669, 768])
+Semantic similarity score = 0.7374481558799744
+
+
+========================= UPPERBOUND: CLIP ZERO-SHOT-based Final Results =========================
+
+
+[Classification Accuracy]
+Total UPPERBOUND: CLIP ZERO-SHOT-based Top-1 Acc: 81.63%
+Total UPPERBOUND: CLIP ZERO-SHOT-based Top-5 Acc: 96.16%
+
+
+[Clustering Accuracy]
+Total UPPERBOUND: CLIP ZERO-SHOT-based cACC: 81.63%
+Total UPPERBOUND: CLIP ZERO-SHOT-based NMI: 86.63%
+Total UPPERBOUND: CLIP ZERO-SHOT-based ARI: 71.88%
+
+
+[ssACC (semantic similarity ACC)]
+ssACC_sbert_base: 87.78%
+=========================          END          =========================
+
+
+========================= OURS: VILANGGUESSED W/ ALPHA=0.7, N_TTA=10-based Final Results =========================
+
+
+[Classification Accuracy]
+Total OURS: VILANGGUESSED W/ ALPHA=0.7, N_TTA=10-based Top-1 Acc: 1.74%
+Total OURS: VILANGGUESSED W/ ALPHA=0.7, N_TTA=10-based Top-5 Acc: 13.33%
+
+
+[Clustering Accuracy]
+Total OURS: VILANGGUESSED W/ ALPHA=0.7, N_TTA=10-based cACC: 72.36%
+Total OURS: VILANGGUESSED W/ ALPHA=0.7, N_TTA=10-based NMI: 81.73%
+Total OURS: VILANGGUESSED W/ ALPHA=0.7, N_TTA=10-based ARI: 64.83%
+
+
+[ssACC (semantic similarity ACC)]
+ssACC_sbert_base: 73.74%
+=========================          END          =========================
+0it [00:00, ?it/s]2it [00:00, 18.50it/s]4it [00:00, 18.63it/s]6it [00:00, 15.96it/s]8it [00:00, 14.90it/s]10it [00:00, 11.08it/s]12it [00:00, 11.69it/s]14it [00:01, 12.62it/s]16it [00:01, 11.11it/s]18it [00:01,  9.06it/s]20it [00:01,  9.11it/s]21it [00:01,  8.80it/s]22it [00:02,  8.59it/s]23it [00:02,  7.03it/s]24it [00:02,  6.80it/s]25it [00:02,  6.56it/s]26it [00:02,  6.35it/s]27it [00:02,  6.91it/s]29it [00:03,  8.63it/s]31it [00:03,  8.45it/s]32it [00:03,  6.98it/s]33it [00:03,  7.46it/s]34it [00:03,  6.67it/s]35it [00:03,  7.00it/s]36it [00:04,  6.24it/s]37it [00:04,  6.44it/s]38it [00:04,  6.94it/s]39it [00:04,  6.52it/s]40it [00:04,  6.22it/s]41it [00:04,  6.68it/s]42it [00:05,  6.19it/s]43it [00:05,  6.35it/s]44it [00:05,  6.99it/s]45it [00:05,  6.11it/s]46it [00:05,  5.63it/s]47it [00:05,  6.01it/s]48it [00:06,  5.24it/s]49it [00:06,  5.81it/s]50it [00:06,  5.72it/s]51it [00:06,  5.81it/s]52it [00:06,  5.59it/s]53it [00:07,  5.25it/s]54it [00:07,  5.86it/s]55it [00:07,  6.01it/s]56it [00:07,  5.61it/s]57it [00:07,  5.97it/s]58it [00:07,  6.20it/s]59it [00:07,  6.19it/s]60it [00:08,  6.24it/s]61it [00:08,  6.75it/s]62it [00:08,  7.13it/s]63it [00:08,  6.36it/s]64it [00:08,  6.72it/s]65it [00:08,  7.00it/s]67it [00:09,  7.47it/s]68it [00:09,  6.56it/s]69it [00:09,  6.29it/s]70it [00:09,  6.83it/s]71it [00:09,  7.44it/s]72it [00:09,  7.11it/s]73it [00:09,  7.11it/s]74it [00:10,  7.32it/s]75it [00:10,  5.67it/s]76it [00:10,  5.55it/s]77it [00:10,  6.21it/s]78it [00:10,  5.74it/s]79it [00:11,  6.52it/s]80it [00:11,  4.10it/s]82it [00:11,  5.23it/s]83it [00:11,  5.38it/s]84it [00:12,  5.47it/s]85it [00:12,  6.07it/s]86it [00:12,  6.00it/s]87it [00:12,  5.49it/s]88it [00:12,  5.81it/s]89it [00:12,  6.09it/s]90it [00:13,  5.91it/s]91it [00:13,  6.36it/s]92it [00:13,  5.95it/s]94it [00:13,  6.76it/s]95it [00:13,  7.32it/s]96it [00:13,  7.50it/s]97it [00:13,  7.38it/s]98it [00:14,  7.81it/s]99it [00:14,  7.70it/s]100it [00:14,  7.09it/s]101it [00:14,  7.59it/s]102it [00:14,  6.85it/s]103it [00:14,  7.49it/s]104it [00:14,  8.03it/s]105it [00:15,  7.82it/s]106it [00:15,  7.20it/s]107it [00:15,  7.17it/s]108it [00:15,  7.12it/s]110it [00:15,  7.41it/s]111it [00:15,  7.30it/s]111it [00:15,  6.99it/s]
+Number of selected candidates = 50
+---> Each Classifier' shapes
+	 GT_classifier = 37
+	 ViLang_guessed = 50
+---> Evaluating
+  0%|          | 0/115 [00:00<?, ?it/s]huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+  1%|          | 1/115 [00:01<02:19,  1.22s/it]  4%|▍         | 5/115 [00:01<00:22,  4.85it/s]  8%|▊         | 9/115 [00:01<00:11,  9.20it/s] 11%|█▏        | 13/115 [00:01<00:07, 13.63it/s] 15%|█▍        | 17/115 [00:01<00:05, 17.85it/s] 18%|█▊        | 21/115 [00:01<00:04, 21.64it/s] 22%|██▏       | 25/115 [00:01<00:03, 24.88it/s] 25%|██▌       | 29/115 [00:02<00:03, 27.43it/s] 29%|██▊       | 33/115 [00:02<00:02, 29.50it/s] 32%|███▏      | 37/115 [00:02<00:02, 31.09it/s] 36%|███▌      | 41/115 [00:02<00:02, 32.23it/s] 39%|███▉      | 45/115 [00:02<00:02, 33.13it/s] 43%|████▎     | 49/115 [00:02<00:01, 33.73it/s] 46%|████▌     | 53/115 [00:02<00:01, 34.10it/s] 50%|████▉     | 57/115 [00:02<00:01, 34.45it/s] 53%|█████▎    | 61/115 [00:02<00:01, 34.66it/s] 57%|█████▋    | 65/115 [00:03<00:01, 34.83it/s] 60%|██████    | 69/115 [00:03<00:01, 34.97it/s] 63%|██████▎   | 73/115 [00:03<00:01, 35.05it/s] 67%|██████▋   | 77/115 [00:03<00:01, 35.09it/s] 70%|███████   | 81/115 [00:03<00:00, 35.08it/s] 74%|███████▍  | 85/115 [00:03<00:00, 35.16it/s] 77%|███████▋  | 89/115 [00:03<00:00, 35.26it/s] 81%|████████  | 93/115 [00:03<00:00, 35.36it/s] 84%|████████▍ | 97/115 [00:03<00:00, 35.42it/s] 88%|████████▊ | 101/115 [00:04<00:00, 35.47it/s] 91%|█████████▏| 105/115 [00:04<00:00, 35.51it/s] 95%|█████████▍| 109/115 [00:04<00:00, 35.55it/s] 98%|█████████▊| 113/115 [00:04<00:00, 35.62it/s]100%|██████████| 115/115 [00:04<00:00, 25.28it/s]
+Loading all-mpnet-base-v2...
+Encoding...
+pred_feats.shape torch.Size([3669, 768])
+gt_feats.shape torch.Size([3669, 768])
+Semantic similarity score = 0.8777691125869751
+---> Evaluating
+  0%|          | 0/115 [00:00<?, ?it/s]huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+  1%|          | 1/115 [00:01<02:32,  1.34s/it]  4%|▍         | 5/115 [00:01<00:24,  4.48it/s]  8%|▊         | 9/115 [00:01<00:12,  8.61it/s] 11%|█▏        | 13/115 [00:01<00:07, 12.90it/s] 15%|█▍        | 17/115 [00:01<00:05, 17.09it/s] 18%|█▊        | 21/115 [00:01<00:04, 20.93it/s] 22%|██▏       | 25/115 [00:02<00:03, 24.31it/s] 25%|██▌       | 29/115 [00:02<00:03, 27.09it/s] 29%|██▊       | 33/115 [00:02<00:02, 29.23it/s] 32%|███▏      | 37/115 [00:02<00:02, 30.93it/s] 36%|███▌      | 41/115 [00:02<00:02, 32.21it/s] 39%|███▉      | 45/115 [00:02<00:02, 33.19it/s] 43%|████▎     | 49/115 [00:02<00:01, 33.90it/s] 46%|████▌     | 53/115 [00:02<00:01, 34.37it/s] 50%|████▉     | 57/115 [00:02<00:01, 34.73it/s] 53%|█████▎    | 61/115 [00:03<00:01, 35.01it/s] 57%|█████▋    | 65/115 [00:03<00:01, 35.19it/s] 60%|██████    | 69/115 [00:03<00:01, 35.32it/s] 63%|██████▎   | 73/115 [00:03<00:01, 35.35it/s] 67%|██████▋   | 77/115 [00:03<00:01, 35.47it/s] 70%|███████   | 81/115 [00:03<00:00, 35.42it/s] 74%|███████▍  | 85/115 [00:03<00:00, 35.49it/s] 77%|███████▋  | 89/115 [00:03<00:00, 35.60it/s] 81%|████████  | 93/115 [00:03<00:00, 35.70it/s] 84%|████████▍ | 97/115 [00:04<00:00, 35.78it/s] 88%|████████▊ | 101/115 [00:04<00:00, 35.80it/s] 91%|█████████▏| 105/115 [00:04<00:00, 35.80it/s] 95%|█████████▍| 109/115 [00:04<00:00, 35.81it/s] 98%|█████████▊| 113/115 [00:04<00:00, 35.84it/s]100%|██████████| 115/115 [00:04<00:00, 24.82it/s]
+Loading all-mpnet-base-v2...
+Encoding...
+pred_feats.shape torch.Size([3669, 768])
+gt_feats.shape torch.Size([3669, 768])
+Semantic similarity score = 0.7351018190383911
+
+
+========================= UPPERBOUND: CLIP ZERO-SHOT-based Final Results =========================
+
+
+[Classification Accuracy]
+Total UPPERBOUND: CLIP ZERO-SHOT-based Top-1 Acc: 81.63%
+Total UPPERBOUND: CLIP ZERO-SHOT-based Top-5 Acc: 96.16%
+
+
+[Clustering Accuracy]
+Total UPPERBOUND: CLIP ZERO-SHOT-based cACC: 81.63%
+Total UPPERBOUND: CLIP ZERO-SHOT-based NMI: 86.63%
+Total UPPERBOUND: CLIP ZERO-SHOT-based ARI: 71.88%
+
+
+[ssACC (semantic similarity ACC)]
+ssACC_sbert_base: 87.78%
+=========================          END          =========================
+
+
+========================= OURS: VILANGGUESSED W/ ALPHA=0.7, N_TTA=10-based Final Results =========================
+
+
+[Classification Accuracy]
+Total OURS: VILANGGUESSED W/ ALPHA=0.7, N_TTA=10-based Top-1 Acc: 1.96%
+Total OURS: VILANGGUESSED W/ ALPHA=0.7, N_TTA=10-based Top-5 Acc: 13.46%
+
+
+[Clustering Accuracy]
+Total OURS: VILANGGUESSED W/ ALPHA=0.7, N_TTA=10-based cACC: 71.82%
+Total OURS: VILANGGUESSED W/ ALPHA=0.7, N_TTA=10-based NMI: 81.07%
+Total OURS: VILANGGUESSED W/ ALPHA=0.7, N_TTA=10-based ARI: 63.67%
+
+
+[ssACC (semantic similarity ACC)]
+ssACC_sbert_base: 73.51%
+=========================          END          =========================
+0it [00:00, ?it/s]1it [00:00,  6.40it/s]3it [00:00,  9.66it/s]4it [00:00,  9.06it/s]5it [00:00,  8.95it/s]6it [00:00,  8.71it/s]7it [00:00,  8.47it/s]9it [00:01,  8.80it/s]11it [00:01, 10.47it/s]13it [00:01, 10.01it/s]15it [00:01,  9.89it/s]17it [00:01,  8.60it/s]18it [00:02,  8.52it/s]19it [00:02,  7.85it/s]20it [00:02,  7.86it/s]22it [00:02,  8.45it/s]23it [00:02,  7.99it/s]24it [00:02,  8.18it/s]25it [00:02,  7.63it/s]26it [00:03,  7.27it/s]27it [00:03,  6.84it/s]28it [00:03,  7.14it/s]29it [00:03,  6.87it/s]30it [00:03,  7.46it/s]31it [00:03,  7.71it/s]32it [00:03,  7.88it/s]33it [00:03,  8.03it/s]34it [00:04,  7.79it/s]35it [00:04,  6.60it/s]36it [00:04,  6.32it/s]37it [00:04,  7.00it/s]38it [00:04,  7.15it/s]39it [00:04,  6.94it/s]40it [00:05,  7.64it/s]41it [00:05,  7.67it/s]42it [00:05,  7.78it/s]43it [00:05,  7.77it/s]44it [00:05,  7.48it/s]45it [00:05,  7.41it/s]46it [00:05,  7.33it/s]47it [00:05,  7.35it/s]48it [00:06,  7.28it/s]49it [00:06,  6.95it/s]50it [00:06,  6.73it/s]52it [00:06,  7.94it/s]53it [00:06,  8.06it/s]55it [00:06,  8.58it/s]57it [00:07,  9.12it/s]58it [00:07,  9.20it/s]59it [00:07,  8.83it/s]60it [00:07,  8.75it/s]61it [00:07,  7.77it/s]62it [00:07,  7.55it/s]64it [00:07,  8.50it/s]65it [00:08,  8.62it/s]66it [00:08,  8.33it/s]67it [00:08,  8.19it/s]68it [00:08,  7.97it/s]69it [00:08,  7.12it/s]70it [00:08,  7.56it/s]72it [00:08,  8.37it/s]73it [00:09,  8.51it/s]74it [00:09,  8.63it/s]75it [00:09,  8.22it/s]77it [00:09,  8.25it/s]78it [00:09,  8.00it/s]79it [00:09,  8.19it/s]80it [00:10,  5.25it/s]82it [00:10,  6.68it/s]84it [00:10,  8.36it/s]85it [00:10,  8.36it/s]86it [00:10,  7.83it/s]87it [00:10,  8.09it/s]88it [00:11,  7.95it/s]89it [00:11,  7.76it/s]90it [00:11,  8.23it/s]91it [00:11,  7.75it/s]92it [00:11,  7.41it/s]94it [00:11,  6.54it/s]95it [00:12,  6.83it/s]96it [00:12,  6.95it/s]97it [00:12,  7.55it/s]98it [00:12,  7.48it/s]99it [00:12,  7.14it/s]101it [00:12,  8.02it/s]102it [00:12,  7.79it/s]104it [00:13,  9.29it/s]105it [00:13,  8.81it/s]106it [00:13,  8.82it/s]107it [00:13,  8.66it/s]108it [00:13,  8.01it/s]109it [00:13,  8.38it/s]110it [00:13,  8.03it/s]111it [00:14,  8.00it/s]111it [00:14,  7.92it/s]
+Number of selected candidates = 50
+---> Each Classifier' shapes
+	 GT_classifier = 37
+	 ViLang_guessed = 50
+---> Evaluating
+  0%|          | 0/115 [00:00<?, ?it/s]huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+  1%|          | 1/115 [00:01<02:25,  1.27s/it]  4%|▍         | 5/115 [00:01<00:23,  4.67it/s]  8%|▊         | 9/115 [00:01<00:11,  8.91it/s] 11%|█▏        | 13/115 [00:01<00:07, 13.27it/s] 15%|█▍        | 17/115 [00:01<00:05, 17.43it/s] 18%|█▊        | 21/115 [00:01<00:04, 21.20it/s] 22%|██▏       | 25/115 [00:01<00:03, 24.48it/s] 25%|██▌       | 29/115 [00:02<00:03, 27.20it/s] 29%|██▊       | 33/115 [00:02<00:02, 29.36it/s] 32%|███▏      | 37/115 [00:02<00:02, 30.98it/s] 36%|███▌      | 41/115 [00:02<00:02, 32.20it/s] 39%|███▉      | 45/115 [00:02<00:02, 33.10it/s] 43%|████▎     | 49/115 [00:02<00:01, 33.76it/s] 46%|████▌     | 53/115 [00:02<00:01, 34.26it/s] 50%|████▉     | 57/115 [00:02<00:01, 34.63it/s] 53%|█████▎    | 61/115 [00:02<00:01, 34.87it/s] 57%|█████▋    | 65/115 [00:03<00:01, 34.92it/s] 60%|██████    | 69/115 [00:03<00:01, 35.09it/s] 63%|██████▎   | 73/115 [00:03<00:01, 35.17it/s] 67%|██████▋   | 77/115 [00:03<00:01, 35.25it/s] 70%|███████   | 81/115 [00:03<00:00, 35.27it/s] 74%|███████▍  | 85/115 [00:03<00:00, 35.34it/s] 77%|███████▋  | 89/115 [00:03<00:00, 35.51it/s] 81%|████████  | 93/115 [00:03<00:00, 35.65it/s] 84%|████████▍ | 97/115 [00:03<00:00, 35.75it/s] 88%|████████▊ | 101/115 [00:04<00:00, 35.84it/s] 91%|█████████▏| 105/115 [00:04<00:00, 35.88it/s] 95%|█████████▍| 109/115 [00:04<00:00, 35.94it/s] 98%|█████████▊| 113/115 [00:04<00:00, 35.94it/s]100%|██████████| 115/115 [00:04<00:00, 25.05it/s]
+Loading all-mpnet-base-v2...
+Encoding...
+pred_feats.shape torch.Size([3669, 768])
+gt_feats.shape torch.Size([3669, 768])
+Semantic similarity score = 0.8777691125869751
+---> Evaluating
+  0%|          | 0/115 [00:00<?, ?it/s]huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+  1%|          | 1/115 [00:01<02:12,  1.17s/it]  4%|▍         | 5/115 [00:01<00:21,  5.04it/s]  8%|▊         | 9/115 [00:01<00:11,  9.52it/s] 11%|█▏        | 13/115 [00:01<00:07, 13.98it/s] 15%|█▍        | 17/115 [00:01<00:05, 18.24it/s] 18%|█▊        | 21/115 [00:01<00:04, 22.00it/s] 22%|██▏       | 25/115 [00:01<00:03, 25.22it/s] 25%|██▌       | 29/115 [00:01<00:03, 27.82it/s] 29%|██▊       | 33/115 [00:02<00:02, 29.87it/s] 32%|███▏      | 37/115 [00:02<00:02, 31.34it/s] 36%|███▌      | 41/115 [00:02<00:02, 32.48it/s] 39%|███▉      | 45/115 [00:02<00:02, 33.30it/s] 43%|████▎     | 49/115 [00:02<00:01, 33.92it/s] 46%|████▌     | 53/115 [00:02<00:01, 34.38it/s] 50%|████▉     | 57/115 [00:02<00:01, 34.69it/s] 53%|█████▎    | 61/115 [00:02<00:01, 34.90it/s] 57%|█████▋    | 65/115 [00:02<00:01, 34.93it/s] 60%|██████    | 69/115 [00:03<00:01, 35.06it/s] 63%|██████▎   | 73/115 [00:03<00:01, 35.07it/s] 67%|██████▋   | 77/115 [00:03<00:01, 35.18it/s] 70%|███████   | 81/115 [00:03<00:00, 35.31it/s] 74%|███████▍  | 85/115 [00:03<00:00, 35.37it/s] 77%|███████▋  | 89/115 [00:03<00:00, 35.51it/s] 81%|████████  | 93/115 [00:03<00:00, 35.65it/s] 84%|████████▍ | 97/115 [00:03<00:00, 35.73it/s] 88%|████████▊ | 101/115 [00:03<00:00, 35.77it/s] 91%|█████████▏| 105/115 [00:04<00:00, 35.81it/s] 95%|█████████▍| 109/115 [00:04<00:00, 35.86it/s] 98%|█████████▊| 113/115 [00:04<00:00, 35.89it/s]100%|██████████| 115/115 [00:04<00:00, 25.73it/s]
+Loading all-mpnet-base-v2...
+Encoding...
+pred_feats.shape torch.Size([3669, 768])
+gt_feats.shape torch.Size([3669, 768])
+Semantic similarity score = 0.7355265617370605
+
+
+========================= UPPERBOUND: CLIP ZERO-SHOT-based Final Results =========================
+
+
+[Classification Accuracy]
+Total UPPERBOUND: CLIP ZERO-SHOT-based Top-1 Acc: 81.63%
+Total UPPERBOUND: CLIP ZERO-SHOT-based Top-5 Acc: 96.16%
+
+
+[Clustering Accuracy]
+Total UPPERBOUND: CLIP ZERO-SHOT-based cACC: 81.63%
+Total UPPERBOUND: CLIP ZERO-SHOT-based NMI: 86.63%
+Total UPPERBOUND: CLIP ZERO-SHOT-based ARI: 71.88%
+
+
+[ssACC (semantic similarity ACC)]
+ssACC_sbert_base: 87.78%
+=========================          END          =========================
+
+
+========================= OURS: VILANGGUESSED W/ ALPHA=0.7, N_TTA=10-based Final Results =========================
+
+
+[Classification Accuracy]
+Total OURS: VILANGGUESSED W/ ALPHA=0.7, N_TTA=10-based Top-1 Acc: 1.94%
+Total OURS: VILANGGUESSED W/ ALPHA=0.7, N_TTA=10-based Top-5 Acc: 13.16%
+
+
+[Clustering Accuracy]
+Total OURS: VILANGGUESSED W/ ALPHA=0.7, N_TTA=10-based cACC: 72.66%
+Total OURS: VILANGGUESSED W/ ALPHA=0.7, N_TTA=10-based NMI: 81.50%
+Total OURS: VILANGGUESSED W/ ALPHA=0.7, N_TTA=10-based ARI: 64.16%
+
+
+[ssACC (semantic similarity ACC)]
+ssACC_sbert_base: 73.55%
+=========================          END          =========================
+0it [00:00, ?it/s]1it [00:00,  5.45it/s]2it [00:00,  5.92it/s]3it [00:00,  6.87it/s]5it [00:00,  7.20it/s]6it [00:00,  7.77it/s]7it [00:00,  7.14it/s]8it [00:01,  6.84it/s]9it [00:01,  6.81it/s]11it [00:01,  7.43it/s]12it [00:01,  7.53it/s]13it [00:01,  7.64it/s]14it [00:01,  8.11it/s]15it [00:02,  8.23it/s]17it [00:02,  9.06it/s]18it [00:02,  8.83it/s]19it [00:02,  8.92it/s]21it [00:02,  8.67it/s]22it [00:02,  8.28it/s]23it [00:02,  8.19it/s]24it [00:03,  7.58it/s]25it [00:03,  6.97it/s]26it [00:03,  7.24it/s]27it [00:03,  7.24it/s]28it [00:03,  7.47it/s]30it [00:03,  9.08it/s]31it [00:04,  7.92it/s]33it [00:04,  8.33it/s]34it [00:04,  7.49it/s]35it [00:04,  7.51it/s]36it [00:04,  7.64it/s]37it [00:04,  7.51it/s]38it [00:04,  7.39it/s]39it [00:05,  7.86it/s]40it [00:05,  6.48it/s]41it [00:05,  6.34it/s]42it [00:05,  6.69it/s]43it [00:05,  7.12it/s]44it [00:05,  7.17it/s]45it [00:05,  7.30it/s]46it [00:06,  6.99it/s]47it [00:06,  6.54it/s]48it [00:06,  6.43it/s]49it [00:06,  6.92it/s]50it [00:06,  6.42it/s]51it [00:06,  6.48it/s]52it [00:07,  7.06it/s]53it [00:07,  6.16it/s]54it [00:07,  6.52it/s]55it [00:07,  6.47it/s]57it [00:07,  8.14it/s]59it [00:07,  8.85it/s]60it [00:08,  8.44it/s]61it [00:08,  8.62it/s]62it [00:08,  8.35it/s]63it [00:08,  8.48it/s]64it [00:08,  8.32it/s]65it [00:08,  8.26it/s]66it [00:08,  7.15it/s]67it [00:08,  6.49it/s]68it [00:09,  6.74it/s]69it [00:09,  6.85it/s]70it [00:09,  6.97it/s]71it [00:09,  6.84it/s]72it [00:09,  6.53it/s]74it [00:09,  8.67it/s]76it [00:10,  9.50it/s]77it [00:10,  9.20it/s]79it [00:10,  9.40it/s]80it [00:10,  6.40it/s]81it [00:10,  6.62it/s]82it [00:10,  6.91it/s]83it [00:11,  7.04it/s]84it [00:11,  7.21it/s]85it [00:11,  7.39it/s]86it [00:11,  7.48it/s]87it [00:11,  7.64it/s]89it [00:11,  8.61it/s]91it [00:12,  8.95it/s]92it [00:12,  8.63it/s]94it [00:12,  7.50it/s]95it [00:12,  7.15it/s]96it [00:12,  7.15it/s]97it [00:12,  7.57it/s]98it [00:13,  7.36it/s]99it [00:13,  6.27it/s]100it [00:13,  6.73it/s]102it [00:13,  8.26it/s]103it [00:13,  7.74it/s]104it [00:13,  7.72it/s]105it [00:13,  7.57it/s]107it [00:14,  9.99it/s]109it [00:14, 11.48it/s]111it [00:14, 12.97it/s]111it [00:14,  7.74it/s]
+Number of selected candidates = 50
+---> Each Classifier' shapes
+	 GT_classifier = 37
+	 ViLang_guessed = 50
+---> Evaluating
+  0%|          | 0/115 [00:00<?, ?it/s]huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+  1%|          | 1/115 [00:01<02:52,  1.51s/it]  4%|▍         | 5/115 [00:01<00:27,  4.00it/s]  8%|▊         | 9/115 [00:01<00:13,  7.78it/s] 11%|█▏        | 13/115 [00:01<00:08, 11.82it/s] 15%|█▍        | 17/115 [00:01<00:06, 15.90it/s] 18%|█▊        | 21/115 [00:02<00:04, 19.76it/s] 22%|██▏       | 25/115 [00:02<00:03, 23.19it/s] 25%|██▌       | 29/115 [00:02<00:03, 26.08it/s] 29%|██▊       | 33/115 [00:02<00:02, 28.43it/s] 32%|███▏      | 37/115 [00:02<00:02, 30.28it/s] 36%|███▌      | 41/115 [00:02<00:02, 31.70it/s] 39%|███▉      | 45/115 [00:02<00:02, 32.79it/s] 43%|████▎     | 49/115 [00:02<00:01, 33.56it/s] 46%|████▌     | 53/115 [00:02<00:01, 34.15it/s] 50%|████▉     | 57/115 [00:03<00:01, 34.55it/s] 53%|█████▎    | 61/115 [00:03<00:01, 34.82it/s] 57%|█████▋    | 65/115 [00:03<00:01, 35.03it/s] 60%|██████    | 69/115 [00:03<00:01, 35.19it/s] 63%|██████▎   | 73/115 [00:03<00:01, 35.25it/s] 67%|██████▋   | 77/115 [00:03<00:01, 35.36it/s] 70%|███████   | 81/115 [00:03<00:00, 35.33it/s] 74%|███████▍  | 85/115 [00:03<00:00, 35.43it/s] 77%|███████▋  | 89/115 [00:04<00:00, 35.57it/s] 81%|████████  | 93/115 [00:04<00:00, 35.67it/s] 84%|████████▍ | 97/115 [00:04<00:00, 35.78it/s] 88%|████████▊ | 101/115 [00:04<00:00, 35.85it/s] 91%|█████████▏| 105/115 [00:04<00:00, 35.89it/s] 95%|█████████▍| 109/115 [00:04<00:00, 35.80it/s] 98%|█████████▊| 113/115 [00:04<00:00, 35.84it/s]100%|██████████| 115/115 [00:04<00:00, 23.82it/s]
+Loading all-mpnet-base-v2...
+Encoding...
+pred_feats.shape torch.Size([3669, 768])
+gt_feats.shape torch.Size([3669, 768])
+Semantic similarity score = 0.8777691125869751
+---> Evaluating
+  0%|          | 0/115 [00:00<?, ?it/s]huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+  1%|          | 1/115 [00:01<02:31,  1.33s/it]  2%|▏         | 2/115 [00:01<01:11,  1.59it/s]  5%|▌         | 6/115 [00:01<00:18,  6.01it/s]  9%|▊         | 10/115 [00:01<00:09, 10.63it/s] 12%|█▏        | 14/115 [00:01<00:06, 15.16it/s] 16%|█▌        | 18/115 [00:01<00:05, 19.35it/s] 19%|█▉        | 22/115 [00:02<00:04, 23.00it/s] 23%|██▎       | 26/115 [00:02<00:03, 26.09it/s] 26%|██▌       | 30/115 [00:02<00:02, 28.52it/s] 30%|██▉       | 34/115 [00:02<00:02, 30.40it/s] 33%|███▎      | 38/115 [00:02<00:02, 31.81it/s] 37%|███▋      | 42/115 [00:02<00:02, 32.78it/s] 40%|████      | 46/115 [00:02<00:02, 33.42it/s] 43%|████▎     | 50/115 [00:02<00:01, 33.98it/s] 47%|████▋     | 54/115 [00:02<00:01, 34.40it/s] 50%|█████     | 58/115 [00:03<00:01, 34.67it/s] 54%|█████▍    | 62/115 [00:03<00:01, 34.90it/s] 57%|█████▋    | 66/115 [00:03<00:01, 35.09it/s] 61%|██████    | 70/115 [00:03<00:01, 35.12it/s] 64%|██████▍   | 74/115 [00:03<00:01, 35.26it/s] 68%|██████▊   | 78/115 [00:03<00:01, 35.23it/s] 71%|███████▏  | 82/115 [00:03<00:00, 35.25it/s] 75%|███████▍  | 86/115 [00:03<00:00, 35.33it/s] 78%|███████▊  | 90/115 [00:03<00:00, 35.34it/s] 82%|████████▏ | 94/115 [00:04<00:00, 35.45it/s] 85%|████████▌ | 98/115 [00:04<00:00, 35.53it/s] 89%|████████▊ | 102/115 [00:04<00:00, 35.57it/s] 92%|█████████▏| 106/115 [00:04<00:00, 35.60it/s] 96%|█████████▌| 110/115 [00:04<00:00, 35.62it/s] 99%|█████████▉| 114/115 [00:04<00:00, 35.66it/s]100%|██████████| 115/115 [00:04<00:00, 24.15it/s]
+Loading all-mpnet-base-v2...
+Encoding...
+pred_feats.shape torch.Size([3669, 768])
+gt_feats.shape torch.Size([3669, 768])
+Semantic similarity score = 0.7405439615249634
+
+
+========================= UPPERBOUND: CLIP ZERO-SHOT-based Final Results =========================
+
+
+[Classification Accuracy]
+Total UPPERBOUND: CLIP ZERO-SHOT-based Top-1 Acc: 81.63%
+Total UPPERBOUND: CLIP ZERO-SHOT-based Top-5 Acc: 96.16%
+
+
+[Clustering Accuracy]
+Total UPPERBOUND: CLIP ZERO-SHOT-based cACC: 81.63%
+Total UPPERBOUND: CLIP ZERO-SHOT-based NMI: 86.63%
+Total UPPERBOUND: CLIP ZERO-SHOT-based ARI: 71.88%
+
+
+[ssACC (semantic similarity ACC)]
+ssACC_sbert_base: 87.78%
+=========================          END          =========================
+
+
+========================= OURS: VILANGGUESSED W/ ALPHA=0.7, N_TTA=10-based Final Results =========================
+
+
+[Classification Accuracy]
+Total OURS: VILANGGUESSED W/ ALPHA=0.7, N_TTA=10-based Top-1 Acc: 1.66%
+Total OURS: VILANGGUESSED W/ ALPHA=0.7, N_TTA=10-based Top-5 Acc: 13.30%
+
+
+[Clustering Accuracy]
+Total OURS: VILANGGUESSED W/ ALPHA=0.7, N_TTA=10-based cACC: 73.04%
+Total OURS: VILANGGUESSED W/ ALPHA=0.7, N_TTA=10-based NMI: 81.89%
+Total OURS: VILANGGUESSED W/ ALPHA=0.7, N_TTA=10-based ARI: 64.75%
+
+
+[ssACC (semantic similarity ACC)]
+ssACC_sbert_base: 74.05%
+=========================          END          =========================
+0it [00:00, ?it/s]1it [00:00,  7.48it/s]2it [00:00,  7.78it/s]3it [00:00,  8.38it/s]4it [00:00,  8.57it/s]5it [00:00,  7.14it/s]6it [00:00,  6.66it/s]7it [00:01,  5.43it/s]8it [00:01,  6.06it/s]9it [00:01,  6.90it/s]11it [00:01,  7.55it/s]12it [00:01,  8.03it/s]13it [00:01,  7.21it/s]14it [00:01,  7.34it/s]15it [00:02,  7.56it/s]16it [00:02,  7.82it/s]17it [00:02,  7.70it/s]19it [00:02,  7.48it/s]20it [00:02,  7.81it/s]21it [00:02,  7.80it/s]22it [00:02,  8.00it/s]23it [00:03,  8.35it/s]24it [00:03,  7.43it/s]26it [00:03,  8.36it/s]27it [00:03,  7.62it/s]29it [00:03,  9.13it/s]30it [00:03,  9.26it/s]31it [00:04,  8.80it/s]32it [00:04,  8.35it/s]33it [00:04,  8.00it/s]34it [00:04,  7.70it/s]35it [00:04,  6.94it/s]36it [00:04,  7.34it/s]38it [00:05,  7.19it/s]39it [00:05,  6.92it/s]40it [00:05,  6.53it/s]41it [00:05,  6.42it/s]42it [00:05,  6.61it/s]43it [00:05,  6.90it/s]44it [00:05,  6.81it/s]45it [00:06,  7.49it/s]46it [00:06,  7.06it/s]47it [00:06,  7.73it/s]48it [00:06,  7.45it/s]49it [00:06,  7.44it/s]50it [00:06,  7.19it/s]51it [00:06,  7.52it/s]52it [00:06,  7.17it/s]54it [00:07,  8.34it/s]55it [00:07,  8.55it/s]57it [00:07,  8.54it/s]58it [00:07,  7.95it/s]59it [00:07,  8.21it/s]60it [00:07,  7.95it/s]62it [00:08,  7.97it/s]64it [00:08,  9.33it/s]66it [00:08,  9.47it/s]67it [00:08,  9.38it/s]68it [00:08,  9.00it/s]70it [00:09,  8.82it/s]71it [00:09,  8.26it/s]72it [00:09,  8.24it/s]73it [00:09,  8.04it/s]75it [00:09,  7.81it/s]77it [00:09,  8.32it/s]78it [00:10,  8.25it/s]80it [00:10,  6.06it/s]81it [00:10,  6.43it/s]82it [00:10,  6.67it/s]83it [00:10,  6.47it/s]84it [00:11,  5.28it/s]85it [00:11,  6.00it/s]86it [00:11,  6.44it/s]87it [00:11,  6.04it/s]89it [00:11,  7.78it/s]90it [00:11,  7.78it/s]91it [00:12,  7.61it/s]92it [00:12,  8.12it/s]94it [00:12,  6.82it/s]95it [00:12,  6.56it/s]96it [00:12,  6.61it/s]98it [00:12,  8.70it/s]100it [00:13, 10.66it/s]102it [00:13, 12.21it/s]104it [00:13, 13.16it/s]106it [00:13, 13.44it/s]108it [00:13, 12.56it/s]110it [00:13, 12.63it/s]111it [00:13,  8.00it/s]
+Number of selected candidates = 50
+---> Each Classifier' shapes
+	 GT_classifier = 37
+	 ViLang_guessed = 50
+---> Evaluating
+  0%|          | 0/115 [00:00<?, ?it/s]huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+  1%|          | 1/115 [00:01<02:21,  1.24s/it]  2%|▏         | 2/115 [00:01<01:05,  1.72it/s]  5%|▌         | 6/115 [00:01<00:16,  6.44it/s]  9%|▊         | 10/115 [00:01<00:09, 11.26it/s] 12%|█▏        | 14/115 [00:01<00:06, 15.84it/s] 16%|█▌        | 18/115 [00:01<00:04, 19.98it/s] 19%|█▉        | 22/115 [00:01<00:03, 23.60it/s] 23%|██▎       | 26/115 [00:02<00:03, 26.52it/s] 26%|██▌       | 30/115 [00:02<00:02, 28.83it/s] 30%|██▉       | 34/115 [00:02<00:02, 30.59it/s] 33%|███▎      | 38/115 [00:02<00:02, 31.93it/s] 37%|███▋      | 42/115 [00:02<00:02, 32.93it/s] 40%|████      | 46/115 [00:02<00:02, 33.68it/s] 43%|████▎     | 50/115 [00:02<00:01, 34.20it/s] 47%|████▋     | 54/115 [00:02<00:01, 34.59it/s] 50%|█████     | 58/115 [00:02<00:01, 34.87it/s] 54%|█████▍    | 62/115 [00:03<00:01, 35.05it/s] 57%|█████▋    | 66/115 [00:03<00:01, 35.13it/s] 61%|██████    | 70/115 [00:03<00:01, 35.23it/s] 64%|██████▍   | 74/115 [00:03<00:01, 35.30it/s] 68%|██████▊   | 78/115 [00:03<00:01, 35.28it/s] 71%|███████▏  | 82/115 [00:03<00:00, 35.32it/s] 75%|███████▍  | 86/115 [00:03<00:00, 35.41it/s] 78%|███████▊  | 90/115 [00:03<00:00, 35.54it/s] 82%|████████▏ | 94/115 [00:03<00:00, 35.66it/s] 85%|████████▌ | 98/115 [00:04<00:00, 35.71it/s] 89%|████████▊ | 102/115 [00:04<00:00, 35.76it/s] 92%|█████████▏| 106/115 [00:04<00:00, 35.74it/s] 96%|█████████▌| 110/115 [00:04<00:00, 35.70it/s] 99%|█████████▉| 114/115 [00:04<00:00, 35.76it/s]100%|██████████| 115/115 [00:04<00:00, 24.74it/s]
+Loading all-mpnet-base-v2...
+Encoding...
+pred_feats.shape torch.Size([3669, 768])
+gt_feats.shape torch.Size([3669, 768])
+Semantic similarity score = 0.8777691721916199
+---> Evaluating
+  0%|          | 0/115 [00:00<?, ?it/s]huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+  1%|          | 1/115 [00:01<02:37,  1.38s/it]  4%|▍         | 5/115 [00:01<00:25,  4.35it/s]  8%|▊         | 9/115 [00:01<00:12,  8.38it/s] 11%|█▏        | 13/115 [00:01<00:08, 12.60it/s] 15%|█▍        | 17/115 [00:01<00:05, 16.77it/s] 18%|█▊        | 21/115 [00:01<00:04, 20.63it/s] 22%|██▏       | 25/115 [00:02<00:03, 23.99it/s] 25%|██▌       | 29/115 [00:02<00:03, 26.83it/s] 29%|██▊       | 33/115 [00:02<00:02, 29.12it/s] 32%|███▏      | 37/115 [00:02<00:02, 30.85it/s] 36%|███▌      | 41/115 [00:02<00:02, 32.22it/s] 39%|███▉      | 45/115 [00:02<00:02, 33.21it/s] 43%|████▎     | 49/115 [00:02<00:01, 33.90it/s] 46%|████▌     | 53/115 [00:02<00:01, 34.35it/s] 50%|████▉     | 57/115 [00:02<00:01, 34.67it/s] 53%|█████▎    | 61/115 [00:03<00:01, 34.93it/s] 57%|█████▋    | 65/115 [00:03<00:01, 35.02it/s] 60%|██████    | 69/115 [00:03<00:01, 35.18it/s] 63%|██████▎   | 73/115 [00:03<00:01, 35.24it/s] 67%|██████▋   | 77/115 [00:03<00:01, 35.39it/s] 70%|███████   | 81/115 [00:03<00:00, 35.39it/s] 74%|███████▍  | 85/115 [00:03<00:00, 35.51it/s] 77%|███████▋  | 89/115 [00:03<00:00, 35.53it/s] 81%|████████  | 93/115 [00:03<00:00, 35.61it/s] 84%|████████▍ | 97/115 [00:04<00:00, 35.69it/s] 88%|████████▊ | 101/115 [00:04<00:00, 35.75it/s] 91%|█████████▏| 105/115 [00:04<00:00, 35.73it/s] 95%|█████████▍| 109/115 [00:04<00:00, 35.71it/s] 98%|█████████▊| 113/115 [00:04<00:00, 35.73it/s]100%|██████████| 115/115 [00:04<00:00, 24.57it/s]
+Loading all-mpnet-base-v2...
+Encoding...
+pred_feats.shape torch.Size([3669, 768])
+gt_feats.shape torch.Size([3669, 768])
+Semantic similarity score = 0.74322509765625
+
+
+========================= UPPERBOUND: CLIP ZERO-SHOT-based Final Results =========================
+
+
+[Classification Accuracy]
+Total UPPERBOUND: CLIP ZERO-SHOT-based Top-1 Acc: 81.63%
+Total UPPERBOUND: CLIP ZERO-SHOT-based Top-5 Acc: 96.16%
+
+
+[Clustering Accuracy]
+Total UPPERBOUND: CLIP ZERO-SHOT-based cACC: 81.63%
+Total UPPERBOUND: CLIP ZERO-SHOT-based NMI: 86.63%
+Total UPPERBOUND: CLIP ZERO-SHOT-based ARI: 71.88%
+
+
+[ssACC (semantic similarity ACC)]
+ssACC_sbert_base: 87.78%
+=========================          END          =========================
+
+
+========================= OURS: VILANGGUESSED W/ ALPHA=0.7, N_TTA=10-based Final Results =========================
+
+
+[Classification Accuracy]
+Total OURS: VILANGGUESSED W/ ALPHA=0.7, N_TTA=10-based Top-1 Acc: 1.64%
+Total OURS: VILANGGUESSED W/ ALPHA=0.7, N_TTA=10-based Top-5 Acc: 13.25%
+
+
+[Clustering Accuracy]
+Total OURS: VILANGGUESSED W/ ALPHA=0.7, N_TTA=10-based cACC: 73.02%
+Total OURS: VILANGGUESSED W/ ALPHA=0.7, N_TTA=10-based NMI: 81.70%
+Total OURS: VILANGGUESSED W/ ALPHA=0.7, N_TTA=10-based ARI: 64.28%
+
+
+[ssACC (semantic similarity ACC)]
+ssACC_sbert_base: 74.32%
+=========================          END          =========================
+0it [00:00, ?it/s]1it [00:00,  5.80it/s]3it [00:00,  9.80it/s]4it [00:00,  8.16it/s]5it [00:00,  7.80it/s]6it [00:00,  8.23it/s]7it [00:00,  7.94it/s]8it [00:00,  8.23it/s]9it [00:01,  7.87it/s]11it [00:01,  8.26it/s]12it [00:01,  7.63it/s]13it [00:01,  8.12it/s]14it [00:01,  7.77it/s]16it [00:01,  9.84it/s]18it [00:02,  8.33it/s]19it [00:02,  8.38it/s]21it [00:02,  9.73it/s]23it [00:02,  8.25it/s]25it [00:03,  7.99it/s]26it [00:03,  7.06it/s]27it [00:03,  7.15it/s]29it [00:03,  8.10it/s]30it [00:03,  7.54it/s]31it [00:03,  7.65it/s]32it [00:04,  7.37it/s]33it [00:04,  6.50it/s]34it [00:04,  7.05it/s]35it [00:04,  7.12it/s]36it [00:04,  7.57it/s]38it [00:04,  9.43it/s]40it [00:04, 10.56it/s]42it [00:05,  9.34it/s]43it [00:05,  8.73it/s]45it [00:05,  8.90it/s]46it [00:05,  8.81it/s]47it [00:05,  8.59it/s]48it [00:05,  7.82it/s]49it [00:06,  7.30it/s]50it [00:06,  7.04it/s]51it [00:06,  7.63it/s]52it [00:06,  6.73it/s]53it [00:06,  6.49it/s]54it [00:06,  6.75it/s]55it [00:06,  6.63it/s]57it [00:07,  7.93it/s]58it [00:07,  7.41it/s]60it [00:07,  8.67it/s]61it [00:07,  8.14it/s]62it [00:07,  8.05it/s]63it [00:07,  7.80it/s]64it [00:08,  7.05it/s]65it [00:08,  7.08it/s]66it [00:08,  7.27it/s]67it [00:08,  6.74it/s]68it [00:08,  6.77it/s]69it [00:08,  6.63it/s]70it [00:08,  6.72it/s]71it [00:09,  7.20it/s]72it [00:09,  7.42it/s]74it [00:09,  9.52it/s]76it [00:09, 10.53it/s]78it [00:09, 11.40it/s]80it [00:09,  9.12it/s]82it [00:10, 10.30it/s]84it [00:10, 11.16it/s]86it [00:10, 12.58it/s]88it [00:10, 13.86it/s]90it [00:10, 14.49it/s]92it [00:10, 14.78it/s]94it [00:10, 13.09it/s]96it [00:11, 14.09it/s]98it [00:11, 14.95it/s]100it [00:11, 15.43it/s]102it [00:11, 15.38it/s]104it [00:11, 15.57it/s]106it [00:11, 16.10it/s]108it [00:11, 16.07it/s]110it [00:11, 15.24it/s]111it [00:12,  9.23it/s]
+Number of selected candidates = 50
+---> Each Classifier' shapes
+	 GT_classifier = 37
+	 ViLang_guessed = 50
+---> Evaluating
+  0%|          | 0/115 [00:00<?, ?it/s]huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+  1%|          | 1/115 [00:01<02:18,  1.21s/it]  4%|▍         | 5/115 [00:01<00:22,  4.89it/s]  8%|▊         | 9/115 [00:01<00:11,  9.27it/s] 11%|█▏        | 13/115 [00:01<00:07, 13.72it/s] 15%|█▍        | 17/115 [00:01<00:05, 17.94it/s] 18%|█▊        | 21/115 [00:01<00:04, 21.77it/s] 22%|██▏       | 25/115 [00:01<00:03, 25.02it/s] 25%|██▌       | 29/115 [00:02<00:03, 27.67it/s] 29%|██▊       | 33/115 [00:02<00:02, 29.65it/s] 32%|███▏      | 37/115 [00:02<00:02, 31.25it/s] 36%|███▌      | 41/115 [00:02<00:02, 32.46it/s] 39%|███▉      | 45/115 [00:02<00:02, 33.28it/s] 43%|████▎     | 49/115 [00:02<00:01, 33.93it/s] 46%|████▌     | 53/115 [00:02<00:01, 34.41it/s] 50%|████▉     | 57/115 [00:02<00:01, 34.68it/s] 53%|█████▎    | 61/115 [00:02<00:01, 34.89it/s] 57%|█████▋    | 65/115 [00:03<00:01, 34.95it/s] 60%|██████    | 69/115 [00:03<00:01, 35.10it/s] 63%|██████▎   | 73/115 [00:03<00:01, 35.17it/s] 67%|██████▋   | 77/115 [00:03<00:01, 35.21it/s] 70%|███████   | 81/115 [00:03<00:00, 35.31it/s] 74%|███████▍  | 85/115 [00:03<00:00, 35.29it/s] 77%|███████▋  | 89/115 [00:03<00:00, 35.40it/s] 81%|████████  | 93/115 [00:03<00:00, 35.52it/s] 84%|████████▍ | 97/115 [00:03<00:00, 35.61it/s] 88%|████████▊ | 101/115 [00:04<00:00, 35.70it/s] 91%|█████████▏| 105/115 [00:04<00:00, 35.72it/s] 95%|█████████▍| 109/115 [00:04<00:00, 35.78it/s] 98%|█████████▊| 113/115 [00:04<00:00, 35.75it/s]100%|██████████| 115/115 [00:04<00:00, 25.41it/s]
+Loading all-mpnet-base-v2...
+Encoding...
+pred_feats.shape torch.Size([3669, 768])
+gt_feats.shape torch.Size([3669, 768])
+Semantic similarity score = 0.8777691721916199
+---> Evaluating
+  0%|          | 0/115 [00:00<?, ?it/s]huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+  1%|          | 1/115 [00:01<02:20,  1.23s/it]  3%|▎         | 3/115 [00:01<00:40,  2.79it/s]  6%|▌         | 7/115 [00:01<00:14,  7.45it/s] 10%|▉         | 11/115 [00:01<00:08, 12.17it/s] 13%|█▎        | 15/115 [00:01<00:06, 16.61it/s] 17%|█▋        | 19/115 [00:01<00:04, 20.66it/s] 20%|██        | 23/115 [00:01<00:03, 24.13it/s] 23%|██▎       | 27/115 [00:02<00:03, 26.95it/s] 27%|██▋       | 31/115 [00:02<00:02, 29.13it/s] 30%|███       | 35/115 [00:02<00:02, 30.81it/s] 34%|███▍      | 39/115 [00:02<00:02, 32.08it/s] 37%|███▋      | 43/115 [00:02<00:02, 32.89it/s] 41%|████      | 47/115 [00:02<00:02, 33.62it/s] 44%|████▍     | 51/115 [00:02<00:01, 34.06it/s] 48%|████▊     | 55/115 [00:02<00:01, 34.42it/s] 51%|█████▏    | 59/115 [00:02<00:01, 34.65it/s] 55%|█████▍    | 63/115 [00:03<00:01, 34.70it/s] 58%|█████▊    | 67/115 [00:03<00:01, 34.89it/s] 62%|██████▏   | 71/115 [00:03<00:01, 34.94it/s] 65%|██████▌   | 75/115 [00:03<00:01, 35.03it/s] 69%|██████▊   | 79/115 [00:03<00:01, 35.07it/s] 72%|███████▏  | 83/115 [00:03<00:00, 35.14it/s] 76%|███████▌  | 87/115 [00:03<00:00, 35.15it/s] 79%|███████▉  | 91/115 [00:03<00:00, 35.26it/s] 83%|████████▎ | 95/115 [00:03<00:00, 35.35it/s] 86%|████████▌ | 99/115 [00:04<00:00, 35.42it/s] 90%|████████▉ | 103/115 [00:04<00:00, 35.46it/s] 93%|█████████▎| 107/115 [00:04<00:00, 35.50it/s] 97%|█████████▋| 111/115 [00:04<00:00, 35.55it/s]100%|██████████| 115/115 [00:04<00:00, 36.42it/s]100%|██████████| 115/115 [00:04<00:00, 24.92it/s]
+Loading all-mpnet-base-v2...
+Encoding...
+pred_feats.shape torch.Size([3669, 768])
+gt_feats.shape torch.Size([3669, 768])
+Semantic similarity score = 0.7390553951263428
+
+
+========================= UPPERBOUND: CLIP ZERO-SHOT-based Final Results =========================
+
+
+[Classification Accuracy]
+Total UPPERBOUND: CLIP ZERO-SHOT-based Top-1 Acc: 81.63%
+Total UPPERBOUND: CLIP ZERO-SHOT-based Top-5 Acc: 96.16%
+
+
+[Clustering Accuracy]
+Total UPPERBOUND: CLIP ZERO-SHOT-based cACC: 81.63%
+Total UPPERBOUND: CLIP ZERO-SHOT-based NMI: 86.63%
+Total UPPERBOUND: CLIP ZERO-SHOT-based ARI: 71.88%
+
+
+[ssACC (semantic similarity ACC)]
+ssACC_sbert_base: 87.78%
+=========================          END          =========================
+
+
+========================= OURS: VILANGGUESSED W/ ALPHA=0.7, N_TTA=10-based Final Results =========================
+
+
+[Classification Accuracy]
+Total OURS: VILANGGUESSED W/ ALPHA=0.7, N_TTA=10-based Top-1 Acc: 1.72%
+Total OURS: VILANGGUESSED W/ ALPHA=0.7, N_TTA=10-based Top-5 Acc: 13.46%
+
+
+[Clustering Accuracy]
+Total OURS: VILANGGUESSED W/ ALPHA=0.7, N_TTA=10-based cACC: 73.02%
+Total OURS: VILANGGUESSED W/ ALPHA=0.7, N_TTA=10-based NMI: 81.72%
+Total OURS: VILANGGUESSED W/ ALPHA=0.7, N_TTA=10-based ARI: 64.65%
+
+
+[ssACC (semantic similarity ACC)]
+ssACC_sbert_base: 73.91%
+=========================          END          =========================
+0it [00:00, ?it/s]1it [00:00,  6.16it/s]3it [00:00,  8.12it/s]4it [00:00,  8.21it/s]5it [00:00,  8.28it/s]6it [00:00,  8.63it/s]7it [00:00,  8.97it/s]9it [00:01,  8.62it/s]11it [00:01,  9.65it/s]13it [00:01,  9.81it/s]15it [00:01,  9.18it/s]16it [00:01,  9.22it/s]17it [00:01,  8.68it/s]19it [00:02,  9.80it/s]21it [00:02, 10.30it/s]23it [00:02,  8.15it/s]24it [00:02,  7.84it/s]26it [00:02,  9.12it/s]27it [00:03,  9.21it/s]29it [00:03, 10.54it/s]31it [00:03,  9.11it/s]32it [00:03,  9.03it/s]33it [00:03,  8.54it/s]34it [00:03,  6.97it/s]35it [00:04,  7.29it/s]37it [00:04,  7.74it/s]38it [00:04,  7.77it/s]39it [00:04,  7.24it/s]40it [00:04,  6.78it/s]41it [00:04,  6.71it/s]43it [00:05,  7.90it/s]44it [00:05,  8.03it/s]45it [00:05,  7.67it/s]46it [00:05,  7.22it/s]47it [00:05,  6.84it/s]48it [00:05,  6.76it/s]50it [00:06,  7.82it/s]51it [00:06,  7.86it/s]52it [00:06,  7.00it/s]53it [00:06,  6.44it/s]54it [00:06,  6.82it/s]55it [00:06,  6.67it/s]56it [00:06,  6.68it/s]57it [00:07,  6.35it/s]58it [00:07,  6.69it/s]60it [00:07,  8.62it/s]62it [00:07, 10.32it/s]64it [00:07, 11.64it/s]66it [00:07, 12.57it/s]68it [00:07, 13.23it/s]70it [00:08, 14.07it/s]72it [00:08, 14.65it/s]74it [00:08, 15.51it/s]76it [00:08, 15.95it/s]78it [00:08, 16.39it/s]80it [00:08, 11.67it/s]82it [00:08, 12.97it/s]84it [00:09, 13.49it/s]86it [00:09, 13.78it/s]88it [00:09, 13.93it/s]90it [00:09, 14.82it/s]92it [00:09, 14.67it/s]94it [00:09, 12.94it/s]96it [00:09, 12.65it/s]98it [00:10, 12.81it/s]100it [00:10, 13.01it/s]102it [00:10, 13.20it/s]104it [00:10, 13.17it/s]106it [00:10, 13.76it/s]108it [00:10, 13.56it/s]110it [00:11, 13.59it/s]111it [00:11, 10.01it/s]
+Number of selected candidates = 50
+---> Each Classifier' shapes
+	 GT_classifier = 37
+	 ViLang_guessed = 50
+---> Evaluating
+  0%|          | 0/115 [00:00<?, ?it/s]huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+  1%|          | 1/115 [00:01<02:34,  1.36s/it]  4%|▍         | 5/115 [00:01<00:24,  4.42it/s]  8%|▊         | 9/115 [00:01<00:12,  8.50it/s] 11%|█▏        | 13/115 [00:01<00:07, 12.75it/s] 15%|█▍        | 17/115 [00:01<00:05, 16.93it/s] 18%|█▊        | 21/115 [00:01<00:04, 20.73it/s] 22%|██▏       | 25/115 [00:02<00:03, 24.07it/s] 25%|██▌       | 29/115 [00:02<00:03, 26.83it/s] 29%|██▊       | 33/115 [00:02<00:02, 29.04it/s] 32%|███▏      | 37/115 [00:02<00:02, 30.75it/s] 36%|███▌      | 41/115 [00:02<00:02, 32.05it/s] 39%|███▉      | 45/115 [00:02<00:02, 33.00it/s] 43%|████▎     | 49/115 [00:02<00:01, 33.70it/s] 46%|████▌     | 53/115 [00:02<00:01, 34.13it/s] 50%|████▉     | 57/115 [00:02<00:01, 34.40it/s] 53%|█████▎    | 61/115 [00:03<00:01, 34.66it/s] 57%|█████▋    | 65/115 [00:03<00:01, 34.84it/s] 60%|██████    | 69/115 [00:03<00:01, 34.99it/s] 63%|██████▎   | 73/115 [00:03<00:01, 35.15it/s] 67%|██████▋   | 77/115 [00:03<00:01, 35.29it/s] 70%|███████   | 81/115 [00:03<00:00, 35.38it/s] 74%|███████▍  | 85/115 [00:03<00:00, 35.42it/s] 77%|███████▋  | 89/115 [00:03<00:00, 35.53it/s] 81%|████████  | 93/115 [00:03<00:00, 35.61it/s] 84%|████████▍ | 97/115 [00:04<00:00, 35.63it/s] 88%|████████▊ | 101/115 [00:04<00:00, 35.64it/s] 91%|█████████▏| 105/115 [00:04<00:00, 35.60it/s] 95%|█████████▍| 109/115 [00:04<00:00, 35.60it/s] 98%|█████████▊| 113/115 [00:04<00:00, 35.61it/s]100%|██████████| 115/115 [00:04<00:00, 24.55it/s]
+Loading all-mpnet-base-v2...
+Encoding...
+pred_feats.shape torch.Size([3669, 768])
+gt_feats.shape torch.Size([3669, 768])
+Semantic similarity score = 0.8777691721916199
+---> Evaluating
+  0%|          | 0/115 [00:00<?, ?it/s]huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+  1%|          | 1/115 [00:01<02:34,  1.36s/it]  4%|▍         | 5/115 [00:01<00:24,  4.41it/s]  8%|▊         | 9/115 [00:01<00:12,  8.48it/s] 11%|█▏        | 13/115 [00:01<00:08, 12.70it/s] 15%|█▍        | 17/115 [00:01<00:05, 16.86it/s] 18%|█▊        | 21/115 [00:01<00:04, 20.70it/s] 22%|██▏       | 25/115 [00:02<00:03, 24.08it/s] 25%|██▌       | 29/115 [00:02<00:03, 26.85it/s] 29%|██▊       | 33/115 [00:02<00:02, 29.06it/s] 32%|███▏      | 37/115 [00:02<00:02, 30.78it/s] 36%|███▌      | 41/115 [00:02<00:02, 31.90it/s] 39%|███▉      | 45/115 [00:02<00:02, 32.75it/s] 43%|████▎     | 49/115 [00:02<00:01, 33.43it/s] 46%|████▌     | 53/115 [00:02<00:01, 33.99it/s] 50%|████▉     | 57/115 [00:02<00:01, 34.40it/s] 53%|█████▎    | 61/115 [00:03<00:01, 34.72it/s] 57%|█████▋    | 65/115 [00:03<00:01, 34.89it/s] 60%|██████    | 69/115 [00:03<00:01, 35.02it/s] 63%|██████▎   | 73/115 [00:03<00:01, 35.11it/s] 67%|██████▋   | 77/115 [00:03<00:01, 35.05it/s] 70%|███████   | 81/115 [00:03<00:00, 35.06it/s] 74%|███████▍  | 85/115 [00:03<00:00, 35.18it/s] 77%|███████▋  | 89/115 [00:03<00:00, 35.36it/s] 81%|████████  | 93/115 [00:03<00:00, 35.51it/s] 84%|████████▍ | 97/115 [00:04<00:00, 35.63it/s] 88%|████████▊ | 101/115 [00:04<00:00, 35.71it/s] 91%|█████████▏| 105/115 [00:04<00:00, 35.75it/s] 95%|█████████▍| 109/115 [00:04<00:00, 35.77it/s] 98%|█████████▊| 113/115 [00:04<00:00, 35.79it/s]100%|██████████| 115/115 [00:04<00:00, 24.58it/s]
+Loading all-mpnet-base-v2...
+Encoding...
+pred_feats.shape torch.Size([3669, 768])
+gt_feats.shape torch.Size([3669, 768])
+Semantic similarity score = 0.7369464039802551
+
+
+========================= UPPERBOUND: CLIP ZERO-SHOT-based Final Results =========================
+
+
+[Classification Accuracy]
+Total UPPERBOUND: CLIP ZERO-SHOT-based Top-1 Acc: 81.63%
+Total UPPERBOUND: CLIP ZERO-SHOT-based Top-5 Acc: 96.16%
+
+
+[Clustering Accuracy]
+Total UPPERBOUND: CLIP ZERO-SHOT-based cACC: 81.63%
+Total UPPERBOUND: CLIP ZERO-SHOT-based NMI: 86.63%
+Total UPPERBOUND: CLIP ZERO-SHOT-based ARI: 71.88%
+
+
+[ssACC (semantic similarity ACC)]
+ssACC_sbert_base: 87.78%
+=========================          END          =========================
+
+
+========================= OURS: VILANGGUESSED W/ ALPHA=0.7, N_TTA=10-based Final Results =========================
+
+
+[Classification Accuracy]
+Total OURS: VILANGGUESSED W/ ALPHA=0.7, N_TTA=10-based Top-1 Acc: 2.10%
+Total OURS: VILANGGUESSED W/ ALPHA=0.7, N_TTA=10-based Top-5 Acc: 13.36%
+
+
+[Clustering Accuracy]
+Total OURS: VILANGGUESSED W/ ALPHA=0.7, N_TTA=10-based cACC: 72.20%
+Total OURS: VILANGGUESSED W/ ALPHA=0.7, N_TTA=10-based NMI: 81.69%
+Total OURS: VILANGGUESSED W/ ALPHA=0.7, N_TTA=10-based ARI: 64.37%
+
+
+[ssACC (semantic similarity ACC)]
+ssACC_sbert_base: 73.69%
+=========================          END          =========================
+
+
+========================= ViLang Final Results of 10 runs, w/ 3 imgs per class=========================
+[Classification Accuracy]
+Top-1 ACC: 1.81%
+Top-5 ACC: 13.30%
+Clustering ACC: 72.73%
+Semantic ACC: 73.88%
+=========================          END          =========================
